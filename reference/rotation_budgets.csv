@@ -1,0 +1,7 @@
+"country_iso3","replaced_crop","lower_usd_per_ha","central_usd_per_ha","upper_usd_per_ha","distribution","lower_usd_per_kg_N_at_26_kg_N_ha","central_usd_per_kg_N_at_26_kg_N_ha","upper_usd_per_kg_N_at_26_kg_N_ha"
+,"Unmatched country–crop budgets",-26,0,26,"Symmetric triangular distribution with mode zero (shared draw)",-1,0,1
+"ZMB","Maize (corn)",-185.82074231094,-114.06373803962,-114.06373803962,"Triangular across matched local budget differences",-7.14695162734386,-4.38706684767769,-4.38706684767769
+"MWI","Maize (corn)",-35.2633817321643,-20.4527614046553,-5.64214107714628,"Triangular across matched local budget differences",-1.35628391277555,-0.786644669409818,-0.217005426044088
+"MWI","Rice",-74.7583692721882,-61.3582842139658,-47.9581991557434,"Triangular across matched local budget differences",-2.87532189508416,-2.35993400822945,-1.84454612137475
+"ZAF","Maize (corn)",-270.533546966087,-270.533546966087,-270.533546966087,"Fixed at the available matched estimate",-10.4051364217726,-10.4051364217726,-10.4051364217726
+"ZWE","Maize (corn)",70,70,70,"Fixed at the available matched estimate",2.69230769230769,2.69230769230769,2.69230769230769

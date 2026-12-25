@@ -1,0 +1,4 @@
+"water_regime","yield_scale","n_response_scale"
+"irrigated",1.15,1.1
+"rainfed_arid",0.6,0.45
+"rainfed_humid",0.9,0.8

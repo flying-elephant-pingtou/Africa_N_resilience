@@ -1,0 +1,1915 @@
+"iso_alpha3","Item.Code","fbs_item","nutrition_mapping_method","price_draw_order"
+"ZAF",156,"Sugar cane","exact_item_map",1568
+"ZAF",56,"Maize and products","exact_item_map",1528
+"SWZ",156,"Sugar cane","exact_item_map",619
+"ETH",15,"Wheat and products","exact_item_map",650
+"CIV",27,"Rice and products","exact_item_map",240
+"AGO",486,"Fruits - Excluding Wine","category_fallback",74
+"ZMB",156,"Sugar cane","exact_item_map",1829
+"ZWE",156,"Sugar cane","exact_item_map",1880
+"MLI",27,"Rice and products","exact_item_map",1124
+"CMR",489,"Fruits - Excluding Wine","category_fallback",359
+"ETH",56,"Maize and products","exact_item_map",668
+"KEN",156,"Sugar cane","exact_item_map",817
+"MLI",402,"Vegetables","category_fallback",1094
+"MLI",430,"Vegetables","category_fallback",1145
+"GHA",489,"Fruits - Excluding Wine","category_fallback",784
+"BDI",486,"Fruits - Excluding Wine","category_fallback",200
+"ZAF",560,"Fruits - Excluding Wine","category_fallback",1578
+"ZAF",15,"Wheat and products","exact_item_map",1539
+"MLI",571,"Fruits - Excluding Wine","category_fallback",1114
+"ZMB",56,"Maize and products","exact_item_map",1815
+"KEN",486,"Fruits - Excluding Wine","category_fallback",831
+"TZA",486,"Fruits - Excluding Wine","category_fallback",1627
+"TZA",27,"Rice and products","exact_item_map",1655
+"GHA",125,"Cassava and products","exact_item_map",778
+"ZAF",490,"Fruits - Excluding Wine","category_fallback",1535
+"MLI",486,"Fruits - Excluding Wine","category_fallback",1117
+"COD",156,"Sugar cane","exact_item_map",472
+"BEN",254,,"processing_conversion_missing",100
+"BDI",463,"Vegetables","category_fallback",213
+"MLI",490,"Fruits - Excluding Wine","category_fallback",1122
+"MLI",567,"Vegetables","category_fallback",1143
+"CIV",156,"Sugar cane","exact_item_map",254
+"ZAF",515,"Fruits - Excluding Wine","category_fallback",1561
+"GHA",27,"Rice and products","exact_item_map",782
+"MLI",463,"Vegetables","category_fallback",1091
+"BEN",27,"Rice and products","exact_item_map",128
+"ZMB",125,"Cassava and products","exact_item_map",1806
+"BFA",619,"Fruits - Excluding Wine","category_fallback",175
+"ZAF",497,"Fruits - Excluding Wine","category_fallback",1584
+"MLI",388,"Vegetables","category_fallback",1132
+"ETH",486,"Fruits - Excluding Wine","category_fallback",675
+"MWI",156,"Sugar cane","exact_item_map",1062
+"ZAF",495,"Fruits - Excluding Wine","category_fallback",1520
+"UGA",156,"Sugar cane","exact_item_map",1778
+"MWI",56,"Maize and products","exact_item_map",1088
+"TZA",156,"Sugar cane","exact_item_map",1657
+"MOZ",156,"Sugar cane","exact_item_map",1315
+"AGO",388,"Vegetables","category_fallback",79
+"ZAF",446,"Vegetables","category_fallback",1519
+"UGA",463,"Vegetables","category_fallback",1771
+"CIV",486,"Fruits - Excluding Wine","category_fallback",229
+"CMR",388,"Vegetables","category_fallback",298
+"MRT",27,"Rice and products","exact_item_map",1160
+"MLI",263,"Oilcrops, Other","exact_item_map",1099
+"KEN",571,"Fruits - Excluding Wine","category_fallback",874
+"MWI",122,"Sweet potatoes","exact_item_map",1051
+"AGO",574,"Fruits - Excluding Wine","category_fallback",80
+"CMR",486,"Fruits - Excluding Wine","category_fallback",302
+"COD",571,"Fruits - Excluding Wine","category_fallback",500
+"AGO",402,"Vegetables","category_fallback",66
+"ZAF",521,"Fruits - Excluding Wine","category_fallback",1573
+"MLI",156,"Sugar cane","exact_item_map",1102
+"MWI",125,"Cassava and products","exact_item_map",1055
+"ZAF",486,"Fruits - Excluding Wine","category_fallback",1537
+"GHA",249,"Coconuts - Incl Copra","exact_item_map",754
+"ZAF",507,"Fruits - Excluding Wine","category_fallback",1585
+"BEN",574,"Fruits - Excluding Wine","category_fallback",96
+"CMR",463,"Vegetables","category_fallback",308
+"ZAF",116,"Potatoes and products","exact_item_map",1580
+"BFA",27,"Rice and products","exact_item_map",181
+"ETH",156,"Sugar cane","exact_item_map",651
+"MLI",397,"Vegetables","category_fallback",1147
+"MWI",571,"Fruits - Excluding Wine","category_fallback",1028
+"GHA",490,"Fruits - Excluding Wine","category_fallback",769
+"KEN",27,"Rice and products","exact_item_map",853
+"GHA",574,"Fruits - Excluding Wine","category_fallback",773
+"TZA",249,"Coconuts - Incl Copra","exact_item_map",1620
+"COD",600,"Fruits - Excluding Wine","category_fallback",504
+"MLI",399,"Vegetables","category_fallback",1113
+"AGO",512,"Fruits - Excluding Wine","category_fallback",90
+"MOZ",249,"Coconuts - Incl Copra","exact_item_map",1326
+"KEN",572,"Fruits - Excluding Wine","category_fallback",835
+"CIV",446,"Vegetables","category_fallback",265
+"TZA",463,"Vegetables","category_fallback",1607
+"COD",463,"Vegetables","category_fallback",487
+"ZWE",15,"Wheat and products","exact_item_map",1868
+"ZMB",15,"Wheat and products","exact_item_map",1818
+"AGO",463,"Vegetables","category_fallback",94
+"COD",574,"Fruits - Excluding Wine","category_fallback",489
+"ETH",27,"Rice and products","exact_item_map",655
+"MLI",358,"Vegetables","category_fallback",1119
+"MOZ",486,"Fruits - Excluding Wine","category_fallback",1299
+"NER",403,"Vegetables","category_fallback",1369
+"ZWE",242,"Groundnuts","exact_item_map",1849
+"KEN",56,"Maize and products","exact_item_map",801
+"MLI",372,"Vegetables","category_fallback",1133
+"MLI",600,"Fruits - Excluding Wine","category_fallback",1092
+"ZAF",403,"Vegetables","category_fallback",1579
+"COD",490,"Fruits - Excluding Wine","category_fallback",495
+"MLI",403,"Vegetables","category_fallback",1138
+"KEN",15,"Wheat and products","exact_item_map",809
+"CIV",249,"Coconuts - Incl Copra","exact_item_map",261
+"AGO",358,"Vegetables","category_fallback",82
+"ZMB",242,"Groundnuts","exact_item_map",1824
+"ZWE",486,"Fruits - Excluding Wine","category_fallback",1862
+"TZA",571,"Fruits - Excluding Wine","category_fallback",1593
+"ZAF",388,"Vegetables","category_fallback",1521
+"MLI",394,"Vegetables","category_fallback",1123
+"TZA",574,"Fruits - Excluding Wine","category_fallback",1592
+"MLI",495,"Fruits - Excluding Wine","category_fallback",1106
+"AGO",156,"Sugar cane","exact_item_map",69
+"AGO",571,"Fruits - Excluding Wine","category_fallback",76
+"ZAF",534,"Fruits - Excluding Wine","category_fallback",1581
+"CMR",574,"Fruits - Excluding Wine","category_fallback",345
+"CMR",156,"Sugar cane","exact_item_map",314
+"TZA",490,"Fruits - Excluding Wine","category_fallback",1616
+"CMR",403,"Vegetables","category_fallback",312
+"SWZ",507,"Fruits - Excluding Wine","category_fallback",625
+"ETH",328,,"non_food_crop",677
+"BWA",463,"Vegetables","category_fallback",146
+"MWI",242,"Groundnuts","exact_item_map",1057
+"MLI",299,"Vegetables","category_fallback",1134
+"ZMB",267,"Oilcrops, Other","exact_item_map",1828
+"BFA",156,"Sugar cane","exact_item_map",169
+"COD",619,"Fruits - Excluding Wine","category_fallback",492
+"ZWE",56,"Maize and products","exact_item_map",1838
+"KEN",176,"Pulses","pulse_group_map",836
+"KEN",358,"Vegetables","category_fallback",824
+"AGO",426,"Vegetables","category_fallback",87
+"ZAF",574,"Fruits - Excluding Wine","category_fallback",1546
+"ZWE",490,"Fruits - Excluding Wine","category_fallback",1870
+"ZAF",236,"Soyabeans","exact_item_map",1548
+"MOZ",463,"Vegetables","category_fallback",1325
+"ETH",358,"Vegetables","category_fallback",672
+"MWI",116,"Potatoes and products","exact_item_map",1048
+"MOZ",388,"Vegetables","category_fallback",1291
+"CMR",328,,"non_food_crop",324
+"MLI",568,"Vegetables","category_fallback",1128
+"MLI",497,"Fruits - Excluding Wine","category_fallback",1126
+"ETH",122,"Sweet potatoes","exact_item_map",643
+"ZAF",394,"Vegetables","category_fallback",1524
+"LSO",463,"Vegetables","category_fallback",888
+"BWA",149,"Roots, Other","exact_item_map",141
+"ZWE",358,"Vegetables","category_fallback",1884
+"ZMB",603,"Fruits - Excluding Wine","category_fallback",1825
+"MWI",619,"Fruits - Excluding Wine","category_fallback",1044
+"ETH",619,"Fruits - Excluding Wine","category_fallback",649
+"GMB",242,"Groundnuts","exact_item_map",745
+"GHA",388,"Vegetables","category_fallback",767
+"NER",358,"Vegetables","category_fallback",1382
+"BWA",83,"Sorghum and products","exact_item_map",153
+"ZWE",571,"Fruits - Excluding Wine","category_fallback",1841
+"ETH",572,"Fruits - Excluding Wine","category_fallback",640
+"ZMB",27,"Rice and products","exact_item_map",1819
+"ETH",136,"Roots, Other","exact_item_map",646
+"COD",572,"Fruits - Excluding Wine","category_fallback",488
+"ZAF",536,"Fruits - Excluding Wine","category_fallback",1549
+"BDI",156,"Sugar cane","exact_item_map",207
+"TZA",388,"Vegetables","category_fallback",1611
+"ZAF",571,"Fruits - Excluding Wine","category_fallback",1534
+"BFA",463,"Vegetables","category_fallback",160
+"KEN",463,"Vegetables","category_fallback",837
+"ZAF",426,"Vegetables","category_fallback",1553
+"TGO",254,,"processing_conversion_missing",1672
+"TGO",27,"Rice and products","exact_item_map",1670
+"BEN",242,"Groundnuts","exact_item_map",124
+"ZAF",358,"Vegetables","category_fallback",1533
+"GAB",489,"Fruits - Excluding Wine","category_fallback",722
+"TGO",56,"Maize and products","exact_item_map",1687
+"BEN",263,"Oilcrops, Other","exact_item_map",127
+"KEN",388,"Vegetables","category_fallback",848
+"ZWE",388,"Vegetables","category_fallback",1894
+"MWI",463,"Vegetables","category_fallback",1078
+"NAM",149,"Roots, Other","exact_item_map",1344
+"ETH",403,"Vegetables","category_fallback",678
+"KEN",490,"Fruits - Excluding Wine","category_fallback",804
+"COG",156,"Sugar cane","exact_item_map",430
+"KEN",619,"Fruits - Excluding Wine","category_fallback",813
+"SWZ",574,"Fruits - Excluding Wine","category_fallback",613
+"BEN",689,"Pimento","exact_item_map",105
+"BEN",401,"Vegetables","category_fallback",123
+"KEN",512,"Fruits - Excluding Wine","category_fallback",821
+"MWI",489,"Fruits - Excluding Wine","category_fallback",1035
+"MWI",27,"Rice and products","exact_item_map",1040
+"MLI",15,"Wheat and products","exact_item_map",1116
+"KEN",116,"Potatoes and products","exact_item_map",856
+"MWI",486,"Fruits - Excluding Wine","category_fallback",1082
+"NER",388,"Vegetables","category_fallback",1371
+"BWA",56,"Maize and products","exact_item_map",138
+"CIV",463,"Vegetables","category_fallback",248
+"ZAF",463,"Vegetables","category_fallback",1560
+"KEN",567,"Vegetables","category_fallback",877
+"BEN",388,"Vegetables","category_fallback",101
+"ZWE",572,"Fruits - Excluding Wine","category_fallback",1840
+"LSO",56,"Maize and products","exact_item_map",882
+"ZWE",116,"Potatoes and products","exact_item_map",1896
+"MOZ",619,"Fruits - Excluding Wine","category_fallback",1313
+"MWI",574,"Fruits - Excluding Wine","category_fallback",1085
+"GMB",254,,"processing_conversion_missing",744
+"CAF",289,"Sesame seed","exact_item_map",383
+"ZWE",403,"Vegetables","category_fallback",1859
+"GHA",486,"Fruits - Excluding Wine","category_fallback",793
+"MLI",426,"Vegetables","category_fallback",1105
+"NER",372,"Vegetables","category_fallback",1373
+"KEN",574,"Fruits - Excluding Wine","category_fallback",803
+"CIV",689,"Pimento","exact_item_map",238
+"BWA",567,"Vegetables","category_fallback",155
+"BEN",619,"Fruits - Excluding Wine","category_fallback",115
+"GHA",571,"Fruits - Excluding Wine","category_fallback",752
+"CIV",512,"Fruits - Excluding Wine","category_fallback",255
+"BEN",125,"Cassava and products","exact_item_map",134
+"NER",394,"Vegetables","category_fallback",1389
+"NAM",56,"Maize and products","exact_item_map",1332
+"ETH",600,"Fruits - Excluding Wine","category_fallback",684
+"MLI",406,"Vegetables","category_fallback",1131
+"TZA",176,"Pulses","pulse_group_map",1652
+"ZMB",463,"Vegetables","category_fallback",1832
+"ZMB",122,"Sweet potatoes","exact_item_map",1811
+"BEN",56,"Maize and products","exact_item_map",121
+"ZWE",463,"Vegetables","category_fallback",1836
+"NER",401,"Vegetables","category_fallback",1361
+"TZA",403,"Vegetables","category_fallback",1646
+"CIV",490,"Fruits - Excluding Wine","category_fallback",243
+"ZWE",497,"Fruits - Excluding Wine","category_fallback",1858
+"KEN",600,"Fruits - Excluding Wine","category_fallback",879
+"ETH",406,"Vegetables","category_fallback",696
+"CIV",572,"Fruits - Excluding Wine","category_fallback",251
+"TGO",125,"Cassava and products","exact_item_map",1662
+"ZAF",328,,"non_food_crop",1552
+"BEN",156,"Sugar cane","exact_item_map",130
+"TZA",619,"Fruits - Excluding Wine","category_fallback",1604
+"GMB",27,"Rice and products","exact_item_map",736
+"MOZ",574,"Fruits - Excluding Wine","category_fallback",1316
+"CMR",567,"Vegetables","category_fallback",358
+"ZWE",394,"Vegetables","category_fallback",1853
+"BWA",267,"Oilcrops, Other","exact_item_map",147
+"COD",403,"Vegetables","category_fallback",471
+"BEN",463,"Vegetables","category_fallback",118
+"NAM",560,"Fruits - Excluding Wine","category_fallback",1337
+"CIV",574,"Fruits - Excluding Wine","category_fallback",227
+"GHA",403,"Vegetables","category_fallback",749
+"BEN",137,"Yams","exact_item_map",109
+"AGO",572,"Fruits - Excluding Wine","category_fallback",85
+"TGO",236,"Soyabeans","exact_item_map",1688
+"MWI",572,"Fruits - Excluding Wine","category_fallback",1083
+"COD",388,"Vegetables","category_fallback",486
+"ETH",603,"Fruits - Excluding Wine","category_fallback",688
+"CIV",399,"Vegetables","category_fallback",270
+"MOZ",490,"Fruits - Excluding Wine","category_fallback",1329
+"BEN",236,"Soyabeans","exact_item_map",106
+"KEN",125,"Cassava and products","exact_item_map",843
+"TGO",137,"Yams","exact_item_map",1694
+"ZMB",79,"Millet and products","exact_item_map",1835
+"TZA",446,"Vegetables","category_fallback",1656
+"ZMB",328,,"non_food_crop",1820
+"KEN",497,"Fruits - Excluding Wine","category_fallback",862
+"DJI",463,"Vegetables","category_fallback",519
+"ZMB",236,"Soyabeans","exact_item_map",1827
+"ZMB",619,"Fruits - Excluding Wine","category_fallback",1805
+"MOZ",403,"Vegetables","category_fallback",1303
+"KEN",44,"Barley and products","exact_item_map",864
+"LSO",116,"Potatoes and products","exact_item_map",883
+"GHA",401,"Vegetables","category_fallback",750
+"TGO",176,"Pulses","pulse_group_map",1678
+"LBR",486,"Fruits - Excluding Wine","category_fallback",907
+"TGO",242,"Groundnuts","exact_item_map",1667
+"MWI",83,"Sorghum and products","exact_item_map",1087
+"TGO",83,"Sorghum and products","exact_item_map",1663
+"CMR",358,"Vegetables","category_fallback",330
+"KEN",197,"Pulses","pulse_group_map",808
+"GHA",689,"Pimento","exact_item_map",776
+"NER",567,"Vegetables","category_fallback",1401
+"KEN",249,"Coconuts - Incl Copra","exact_item_map",872
+"ZWE",79,"Millet and products","exact_item_map",1888
+"KEN",195,"Pulses","pulse_group_map",812
+"GMB",79,"Millet and products","exact_item_map",733
+"ZWE",125,"Cassava and products","exact_item_map",1891
+"LBR",463,"Vegetables","category_fallback",904
+"ZWE",122,"Sweet potatoes","exact_item_map",1905
+"GAB",156,"Sugar cane","exact_item_map",718
+"BFA",388,"Vegetables","category_fallback",188
+"SWZ",463,"Vegetables","category_fallback",609
+"ZWE",83,"Sorghum and products","exact_item_map",1883
+"ZWE",567,"Vegetables","category_fallback",1882
+"ZAF",567,"Vegetables","category_fallback",1551
+"NER",27,"Rice and products","exact_item_map",1393
+"TZA",254,,"processing_conversion_missing",1621
+"ZAF",526,"Fruits - Excluding Wine","category_fallback",1543
+"MOZ",600,"Fruits - Excluding Wine","category_fallback",1305
+"LBR",446,"Vegetables","category_fallback",901
+"KEN",603,"Fruits - Excluding Wine","category_fallback",811
+"GHA",156,"Sugar cane","exact_item_map",774
+"NAM",15,"Wheat and products","exact_item_map",1347
+"BWA",403,"Vegetables","category_fallback",135
+"MWI",495,"Fruits - Excluding Wine","category_fallback",1056
+"BEN",430,"Vegetables","category_fallback",122
+"UGA",388,"Vegetables","category_fallback",1795
+"COD",394,"Vegetables","category_fallback",483
+"CMR",568,"Vegetables","category_fallback",329
+"CIV",507,"Fruits - Excluding Wine","category_fallback",237
+"KEN",495,"Fruits - Excluding Wine","category_fallback",795
+"NER",463,"Vegetables","category_fallback",1400
+"COG",489,"Fruits - Excluding Wine","category_fallback",421
+"BEN",486,"Fruits - Excluding Wine","category_fallback",103
+"BEN",403,"Vegetables","category_fallback",113
+"KEN",403,"Vegetables","category_fallback",832
+"KEN",242,"Groundnuts","exact_item_map",815
+"MOZ",571,"Fruits - Excluding Wine","category_fallback",1317
+"CIV",388,"Vegetables","category_fallback",272
+"KEN",373,"Vegetables","category_fallback",823
+"KEN",122,"Sweet potatoes","exact_item_map",807
+"LBR",156,"Sugar cane","exact_item_map",896
+"MWI",490,"Fruits - Excluding Wine","category_fallback",1052
+"KEN",489,"Fruits - Excluding Wine","category_fallback",826
+"BWA",619,"Fruits - Excluding Wine","category_fallback",152
+"KEN",270,"Rape and Mustardseed","exact_item_map",828
+"BWA",490,"Fruits - Excluding Wine","category_fallback",137
+"BFA",486,"Fruits - Excluding Wine","category_fallback",167
+"NER",156,"Sugar cane","exact_item_map",1394
+"KEN",211,"Pulses","pulse_group_map",798
+"GHA",430,"Vegetables","category_fallback",790
+"ZWE",328,,"non_food_crop",1845
+"SWZ",388,"Vegetables","category_fallback",612
+"KEN",83,"Sorghum and products","exact_item_map",851
+"COG",463,"Vegetables","category_fallback",436
+"BWA",358,"Vegetables","category_fallback",136
+"BEN",571,"Fruits - Excluding Wine","category_fallback",132
+"ZWE",267,"Oilcrops, Other","exact_item_map",1848
+"TZA",567,"Vegetables","category_fallback",1630
+"ZAF",339,"Oilcrops, Other","exact_item_map",1522
+"TZA",430,"Vegetables","category_fallback",1639
+"KEN",426,"Vegetables","category_fallback",854
+"ZWE",203,"Pulses","pulse_group_map",1889
+"COD",358,"Vegetables","category_fallback",485
+"NER",339,"Oilcrops, Other","exact_item_map",1372
+"ZAF",619,"Fruits - Excluding Wine","category_fallback",1527
+"ZWE",195,"Pulses","pulse_group_map",1850
+"COD",507,"Fruits - Excluding Wine","category_fallback",505
+"BEN",217,"Nuts and products","nut_group_map",129
+"ZWE",495,"Fruits - Excluding Wine","category_fallback",1902
+"NAM",619,"Fruits - Excluding Wine","category_fallback",1355
+"ZWE",430,"Vegetables","category_fallback",1893
+"BWA",211,"Pulses","pulse_group_map",145
+"NAM",79,"Millet and products","exact_item_map",1345
+"ZMB",116,"Potatoes and products","exact_item_map",1831
+"NER",426,"Vegetables","category_fallback",1356
+"GHA",399,"Vegetables","category_fallback",780
+"LSO",619,"Fruits - Excluding Wine","category_fallback",886
+"TZA",358,"Vegetables","category_fallback",1599
+"MOZ",603,"Fruits - Excluding Wine","category_fallback",1308
+"ZAF",544,"Fruits - Excluding Wine","category_fallback",1525
+"ZWE",426,"Vegetables","category_fallback",1900
+"ZWE",176,"Pulses","pulse_group_map",1852
+"ZAF",372,"Vegetables","category_fallback",1583
+"GMB",56,"Maize and products","exact_item_map",734
+"CIV",401,"Vegetables","category_fallback",223
+"MWI",388,"Vegetables","category_fallback",1050
+"ETH",401,"Vegetables","category_fallback",707
+"MWI",267,"Oilcrops, Other","exact_item_map",1061
+"ZAF",512,"Fruits - Excluding Wine","category_fallback",1550
+"MWI",79,"Millet and products","exact_item_map",1046
+"CIV",619,"Fruits - Excluding Wine","category_fallback",246
+"ZAF",397,"Vegetables","category_fallback",1582
+"BWA",108,"Cereals, other","exact_item_map",149
+"TGO",619,"Fruits - Excluding Wine","category_fallback",1689
+"ETH",211,"Pulses","pulse_group_map",660
+"COD",372,"Vegetables","category_fallback",503
+"COD",497,"Fruits - Excluding Wine","category_fallback",509
+"GHA",176,"Pulses","pulse_group_map",760
+"MWI",600,"Fruits - Excluding Wine","category_fallback",1084
+"AGO",406,"Vegetables","category_fallback",92
+"COG",571,"Fruits - Excluding Wine","category_fallback",417
+"ETH",402,"Vegetables","category_fallback",690
+"MWI",394,"Vegetables","category_fallback",1076
+"GMB",619,"Fruits - Excluding Wine","category_fallback",738
+"ZMB",574,"Fruits - Excluding Wine","category_fallback",1810
+"ZWE",44,"Barley and products","exact_item_map",1863
+"BEN",176,"Pulses","pulse_group_map",131
+"TGO",249,"Coconuts - Incl Copra","exact_item_map",1660
+"CIV",394,"Vegetables","category_fallback",239
+"MWI",328,,"non_food_crop",1086
+"KEN",656,"Coffee and products","exact_item_map",847
+"KEN",79,"Millet and products","exact_item_map",873
+"ZAF",600,"Fruits - Excluding Wine","category_fallback",1565
+"BWA",426,"Vegetables","category_fallback",142
+"BWA",388,"Vegetables","category_fallback",144
+"MRT",463,"Vegetables","category_fallback",1158
+"TZA",560,"Fruits - Excluding Wine","category_fallback",1653
+"MWI",603,"Fruits - Excluding Wine","category_fallback",1054
+"ZWE",507,"Fruits - Excluding Wine","category_fallback",1879
+"MLI",157,"Sugar beet","exact_item_map",1130
+"MWI",176,"Pulses","pulse_group_map",1045
+"TGO",263,"Oilcrops, Other","exact_item_map",1692
+"LSO",83,"Sorghum and products","exact_item_map",880
+"BFA",603,"Fruits - Excluding Wine","category_fallback",183
+"ZWE",534,"Fruits - Excluding Wine","category_fallback",1875
+"ZWE",574,"Fruits - Excluding Wine","category_fallback",1878
+"TGO",490,"Fruits - Excluding Wine","category_fallback",1679
+"TGO",486,"Fruits - Excluding Wine","category_fallback",1666
+"BFA",571,"Fruits - Excluding Wine","category_fallback",187
+"CIV",397,"Vegetables","category_fallback",221
+"ZWE",397,"Vegetables","category_fallback",1877
+"NER",689,"Pimento","exact_item_map",1359
+"MWI",497,"Fruits - Excluding Wine","category_fallback",1041
+"ZMB",403,"Vegetables","category_fallback",1834
+"LSO",176,"Pulses","pulse_group_map",885
+"ZAF",558,"Fruits - Excluding Wine","category_fallback",1586
+"ZAF",568,"Vegetables","category_fallback",1588
+"NER",568,"Vegetables","category_fallback",1395
+"ZMB",83,"Sorghum and products","exact_item_map",1808
+"TGO",463,"Vegetables","category_fallback",1682
+"ZMB",490,"Fruits - Excluding Wine","category_fallback",1826
+"ETH",181,"Pulses","pulse_group_map",664
+"BEN",83,"Sorghum and products","exact_item_map",125
+"GHA",328,,"non_food_crop",788
+"BEN",328,,"non_food_crop",116
+"SYC",249,"Coconuts - Incl Copra","exact_item_map",1511
+"ZWE",339,"Oilcrops, Other","exact_item_map",1843
+"ZWE",289,"Sesame seed","exact_item_map",1867
+"ETH",388,"Vegetables","category_fallback",641
+"BWA",373,"Vegetables","category_fallback",143
+"MWI",289,"Sesame seed","exact_item_map",1067
+"MWI",358,"Vegetables","category_fallback",1077
+"KEN",339,"Oilcrops, Other","exact_item_map",816
+"ZWE",619,"Fruits - Excluding Wine","category_fallback",1865
+"ZAF",393,"Vegetables","category_fallback",1526
+"TZA",821,,"non_food_crop",1591
+"ZMB",176,"Pulses","pulse_group_map",1821
+"MWI",403,"Vegetables","category_fallback",1043
+"ZWE",446,"Vegetables","category_fallback",1856
+"BWA",116,"Potatoes and products","exact_item_map",148
+"ZWE",560,"Fruits - Excluding Wine","category_fallback",1871
+"CIV",402,"Vegetables","category_fallback",244
+"MLI",507,"Fruits - Excluding Wine","category_fallback",1142
+"ZMB",388,"Vegetables","category_fallback",1817
+"TZA",667,"Tea (including mate)","exact_item_map",1658
+"BEN",211,"Pulses","pulse_group_map",104
+"TGO",203,"Pulses","pulse_group_map",1680
+"ZWE",515,"Fruits - Excluding Wine","category_fallback",1855
+"ZWE",521,"Fruits - Excluding Wine","category_fallback",1869
+"GAB",486,"Fruits - Excluding Wine","category_fallback",726
+"TGO",656,"Coffee and products","exact_item_map",1693
+"MWI",534,"Fruits - Excluding Wine","category_fallback",1032
+"GMB",83,"Sorghum and products","exact_item_map",746
+"ZAF",234,"Nuts and products","nut_group_map",1542
+"GHA",463,"Vegetables","category_fallback",758
+"NAM",403,"Vegetables","category_fallback",1333
+"NAM",116,"Potatoes and products","exact_item_map",1348
+"ZWE",401,"Vegetables","category_fallback",1898
+"ETH",512,"Fruits - Excluding Wine","category_fallback",698
+"NER",399,"Vegetables","category_fallback",1399
+"TGO",79,"Millet and products","exact_item_map",1673
+"ETH",176,"Pulses","pulse_group_map",659
+"GMB",125,"Cassava and products","exact_item_map",735
+"BWA",79,"Millet and products","exact_item_map",150
+"BEN",249,"Coconuts - Incl Copra","exact_item_map",111
+"TZA",401,"Vegetables","category_fallback",1640
+"BWA",328,,"non_food_crop",154
+"MWI",275,,"non_food_crop",1065
+"NAM",463,"Vegetables","category_fallback",1340
+"COG",249,"Coconuts - Incl Copra","exact_item_map",446
+"COG",572,"Fruits - Excluding Wine","category_fallback",454
+"ZWE",552,"Fruits - Excluding Wine","category_fallback",1873
+"MWI",826,,"non_food_crop",1049
+"BWA",242,"Groundnuts","exact_item_map",139
+"TZA",521,"Fruits - Excluding Wine","category_fallback",1645
+"GMB",463,"Vegetables","category_fallback",743
+"GAB",463,"Vegetables","category_fallback",714
+"LSO",15,"Wheat and products","exact_item_map",889
+"TGO",661,"Cocoa Beans and products","exact_item_map",1661
+"KEN",430,"Vegetables","category_fallback",839
+"MLI",577,"Fruits - Excluding Wine","category_fallback",1137
+"BWA",15,"Wheat and products","exact_item_map",140
+"BFA",430,"Vegetables","category_fallback",189
+"ETH",191,"Pulses","pulse_group_map",669
+"ZWE",211,"Pulses","pulse_group_map",1912
+"KEN",507,"Fruits - Excluding Wine","category_fallback",845
+"ETH",187,"Pulses","pulse_group_map",666
+"NAM",211,"Pulses","pulse_group_map",1334
+"NER",406,"Vegetables","category_fallback",1385
+"CIV",263,"Oilcrops, Other","exact_item_map",219
+"KEN",826,,"non_food_crop",830
+"GMB",571,"Fruits - Excluding Wine","category_fallback",747
+"KEN",236,"Soyabeans","exact_item_map",834
+"TZA",536,"Fruits - Excluding Wine","category_fallback",1636
+"ZAF",27,"Rice and products","exact_item_map",1541
+"DJI",388,"Vegetables","category_fallback",521
+"TGO",328,,"non_food_crop",1674
+"BFA",402,"Vegetables","category_fallback",156
+"NAM",83,"Sorghum and products","exact_item_map",1339
+"MWI",195,"Pulses","pulse_group_map",1071
+"ETH",205,"Pulses","pulse_group_map",671
+"KEN",217,"Nuts and products","nut_group_map",814
+"KEN",397,"Vegetables","category_fallback",841
+"KEN",401,"Vegetables","category_fallback",818
+"ZMB",211,"Pulses","pulse_group_map",1807
+"ZWE",603,"Fruits - Excluding Wine","category_fallback",1864
+"NAM",577,"Fruits - Excluding Wine","category_fallback",1343
+"COG",507,"Fruits - Excluding Wine","category_fallback",457
+"COG",497,"Fruits - Excluding Wine","category_fallback",425
+"TGO",388,"Vegetables","category_fallback",1664
+"ZWE",406,"Vegetables","category_fallback",1851
+"MWI",515,"Fruits - Excluding Wine","category_fallback",1059
+"MWI",187,"Pulses","pulse_group_map",1068
+"COG",399,"Vegetables","category_fallback",438
+"GMB",289,"Sesame seed","exact_item_map",740
+"NAM",490,"Fruits - Excluding Wine","category_fallback",1350
+"BEN",79,"Millet and products","exact_item_map",119
+"ETH",265,,"non_food_crop",680
+"SYC",463,"Vegetables","category_fallback",1518
+"BWA",122,"Sweet potatoes","exact_item_map",151
+"GMB",195,"Pulses","pulse_group_map",739
+"CMR",399,"Vegetables","category_fallback",357
+"MWI",430,"Vegetables","category_fallback",1033
+"TZA",234,"Nuts and products","nut_group_map",1613
+"LBR",388,"Vegetables","category_fallback",908
+"NAM",388,"Vegetables","category_fallback",1341
+"ETH",236,"Soyabeans","exact_item_map",642
+"COG",600,"Fruits - Excluding Wine","category_fallback",451
+"MWI",512,"Fruits - Excluding Wine","category_fallback",1058
+"COM",388,"Vegetables","category_fallback",396
+"BEN",122,"Sweet potatoes","exact_item_map",108
+"UGA",574,"Fruits - Excluding Wine","category_fallback",1787
+"ZMB",486,"Fruits - Excluding Wine","category_fallback",1813
+"KEN",521,"Fruits - Excluding Wine","category_fallback",840
+"ETH",407,"Vegetables","category_fallback",686
+"KEN",536,"Fruits - Excluding Wine","category_fallback",871
+"MWI",399,"Vegetables","category_fallback",1079
+"ZAF",414,"Vegetables","fresh_legume_as_vegetable",1574
+"NER",407,"Vegetables","category_fallback",1383
+"COG",358,"Vegetables","category_fallback",437
+"BFA",401,"Vegetables","category_fallback",174
+"LSO",44,"Barley and products","exact_item_map",884
+"ZWE",108,"Cereals, other","exact_item_map",1860
+"TGO",136,"Roots, Other","exact_item_map",1690
+"NAM",358,"Vegetables","category_fallback",1342
+"MWI",211,"Pulses","pulse_group_map",1081
+"KEN",267,"Oilcrops, Other","exact_item_map",878
+"KEN",789,,"non_food_crop",870
+"GMB",94,"Cereals, other","exact_item_map",737
+"KEN",149,"Roots, Other","exact_item_map",868
+"BEN",490,"Fruits - Excluding Wine","category_fallback",110
+"TGO",94,"Cereals, other","exact_item_map",1671
+"ETH",201,"Pulses","pulse_group_map",653
+"ZAF",401,"Vegetables","category_fallback",1545
+"KEN",406,"Vegetables","category_fallback",865
+"COG",373,"Vegetables","category_fallback",440
+"TGO",574,"Fruits - Excluding Wine","category_fallback",1668
+"ZMB",689,"Pimento","exact_item_map",1809
+"ZAF",826,,"non_food_crop",1572
+"MWI",689,"Pimento","exact_item_map",1064
+"ETH",397,"Vegetables","category_fallback",683
+"TGO",689,"Pimento","exact_item_map",1683
+"NAM",242,"Groundnuts","exact_item_map",1351
+"BEN",289,"Sesame seed","exact_item_map",117
+"NAM",567,"Vegetables","category_fallback",1346
+"KEN",289,"Sesame seed","exact_item_map",827
+"ZMB",656,"Coffee and products","exact_item_map",1822
+"ZAF",523,"Fruits - Excluding Wine","category_fallback",1562
+"GAB",27,"Rice and products","exact_item_map",719
+"COG",372,"Vegetables","category_fallback",432
+"LSO",187,"Pulses","pulse_group_map",881
+"COM",463,"Vegetables","category_fallback",407
+"KEN",544,"Fruits - Excluding Wine","category_fallback",838
+"MWI",397,"Vegetables","category_fallback",1026
+"KEN",698,"Cloves","exact_item_map",857
+"KEN",75,"Oats","exact_item_map",859
+"TZA",417,"Vegetables","fresh_legume_as_vegetable",1596
+"ZMB",203,"Pulses","pulse_group_map",1816
+"KEN",265,,"non_food_crop",875
+"COD",414,"Vegetables","fresh_legume_as_vegetable",475
+"NAM",426,"Vegetables","category_fallback",1335
+"COD",426,"Vegetables","category_fallback",478
+"TGO",122,"Sweet potatoes","exact_item_map",1676
+"COG",403,"Vegetables","category_fallback",456
+"KEN",689,"Pimento","exact_item_map",850
+"TGO",826,,"non_food_crop",1681
+"GAB",574,"Fruits - Excluding Wine","category_fallback",720
+"ETH",667,"Tea (including mate)","exact_item_map",681
+"ZAF",417,"Vegetables","fresh_legume_as_vegetable",1589
+"KEN",754,,"non_food_crop",863
+"TGO",289,"Sesame seed","exact_item_map",1685
+"KEN",201,"Pulses","pulse_group_map",858
+"ZWE",656,"Coffee and products","exact_item_map",1892
+"NER",397,"Vegetables","category_fallback",1387
+"MWI",15,"Wheat and products","exact_item_map",1060
+"ZMB",195,"Pulses","pulse_group_map",1804
+"ZWE",780,,"non_food_crop",1844
+"ZWE",512,"Fruits - Excluding Wine","category_fallback",1854
+"TZA",420,"Vegetables","fresh_legume_as_vegetable",1595
+"KEN",667,"Tea (including mate)","exact_item_map",861
+"KEN",191,"Pulses","pulse_group_map",867
+"GAB",512,"Fruits - Excluding Wine","category_fallback",728
+"LSO",75,"Oats","exact_item_map",887
+"COG",426,"Vegetables","category_fallback",435
+"ZWE",723,"Spices","spice_group_map",1903
+"TGO",191,"Pulses","pulse_group_map",1665
+"TGO",149,"Roots, Other","exact_item_map",1675
+"ZMB",44,"Barley and products","exact_item_map",1833
+"ZWE",689,"Pimento","exact_item_map",1872
+"ZAF",459,"Miscellaneous","exact_item_map",1575
+"COM",397,"Vegetables","category_fallback",408
+"SYC",388,"Vegetables","category_fallback",1510
+"ZWE",75,"Oats","exact_item_map",1904
+"DJI",568,"Vegetables","category_fallback",531
+"TZA",414,"Vegetables","fresh_legume_as_vegetable",1590
+"COD",397,"Vegetables","category_fallback",461
+"MWI",401,"Vegetables","category_fallback",1029
+"KEN",372,"Vegetables","category_fallback",820
+"CMR",407,"Vegetables","category_fallback",350
+"BFA",490,"Fruits - Excluding Wine","category_fallback",161
+"DJI",402,"Vegetables","category_fallback",512
+"KEN",407,"Vegetables","category_fallback",849
+"KEN",137,"Yams","exact_item_map",797
+"BFA",497,"Fruits - Excluding Wine","category_fallback",184
+"BEN",339,"Oilcrops, Other","exact_item_map",114
+"BEN",234,"Nuts and products","nut_group_map",126
+"MWI",234,"Nuts and products","nut_group_map",1072
+"ZWE",367,"Vegetables","category_fallback",1890
+"ZWE",407,"Vegetables","category_fallback",1847
+"GMB",328,,"non_food_crop",742
+"BFA",495,"Fruits - Excluding Wine","category_fallback",166
+"KEN",393,"Vegetables","category_fallback",802
+"NAM",571,"Fruits - Excluding Wine","category_fallback",1354
+"ZWE",149,"Roots, Other","exact_item_map",1906
+"KEN",687,"Pepper","exact_item_map",860
+"ZMB",723,"Spices","spice_group_map",1823
+"ZWE",544,"Fruits - Excluding Wine","category_fallback",1910
+"NAM",401,"Vegetables","category_fallback",1349
+"KEN",333,"Oilcrops, Other","exact_item_map",876
+"BFA",507,"Fruits - Excluding Wine","category_fallback",190
+"CPV",249,"Coconuts - Incl Copra","exact_item_map",275
+"KEN",534,"Fruits - Excluding Wine","category_fallback",806
+"KEN",577,"Fruits - Excluding Wine","category_fallback",822
+"ETH",534,"Fruits - Excluding Wine","category_fallback",657
+"NAM",267,"Oilcrops, Other","exact_item_map",1338
+"ZWE",536,"Fruits - Excluding Wine","category_fallback",1913
+"MWI",426,"Vegetables","category_fallback",1069
+"MWI",560,"Fruits - Excluding Wine","category_fallback",1038
+"KEN",328,,"non_food_crop",819
+"CPV",388,"Vegetables","category_fallback",286
+"CIV",720,"Spices","spice_group_map",266
+"ZAF",667,"Tea (including mate)","exact_item_map",1557
+"CMR",507,"Fruits - Excluding Wine","category_fallback",336
+"NAM",568,"Vegetables","category_fallback",1352
+"ZWE",568,"Vegetables","category_fallback",1897
+"ZWE",541,"Fruits - Excluding Wine","category_fallback",1842
+"DJI",567,"Vegetables","category_fallback",529
+"KEN",515,"Fruits - Excluding Wine","category_fallback",844
+"MWI",567,"Vegetables","category_fallback",1074
+"KEN",526,"Fruits - Excluding Wine","category_fallback",825
+"CIV",414,"Vegetables","fresh_legume_as_vegetable",220
+"KEN",558,"Fruits - Excluding Wine","category_fallback",800
+"CIV",423,"Vegetables","fresh_legume_as_vegetable",228
+"MWI",536,"Fruits - Excluding Wine","category_fallback",1042
+"ETH",420,"Vegetables","fresh_legume_as_vegetable",708
+"DJI",399,"Vegetables","category_fallback",527
+"KEN",367,"Vegetables","category_fallback",796
+"MWI",191,"Pulses","pulse_group_map",1070
+"CMR",512,"Fruits - Excluding Wine","category_fallback",322
+"MWI",544,"Fruits - Excluding Wine","category_fallback",1027
+"ZWE",366,"Vegetables","category_fallback",1839
+"BEN",577,"Fruits - Excluding Wine","category_fallback",112
+"ZWE",393,"Vegetables","category_fallback",1895
+"ETH",720,"Spices","spice_group_map",689
+"BEN",224,"Miscellaneous","category_fallback",95
+"BEN",136,"Roots, Other","exact_item_map",99
+"TGO",723,"Spices","spice_group_map",1686
+"GHA",397,"Vegetables","category_fallback",768
+"CPV",463,"Vegetables","category_fallback",281
+"ZWE",220,"Nuts and products","nut_group_map",1908
+"MWI",201,"Pulses","pulse_group_map",1075
+"TZA",720,"Spices","spice_group_map",1633
+"ZWE",826,,"non_food_crop",1909
+"ZWE",547,"Fruits - Excluding Wine","category_fallback",1899
+"ZWE",711,"Spices","spice_group_map",1911
+"BEN",94,"Cereals, other","exact_item_map",133
+"ETH",414,"Vegetables","fresh_legume_as_vegetable",702
+"TGO",358,"Vegetables","category_fallback",1677
+"DJI",430,"Vegetables","category_fallback",514
+"CPV",358,"Vegetables","category_fallback",274
+"CMR",600,"Fruits - Excluding Wine","category_fallback",340
+"MWI",236,"Soyabeans","exact_item_map",1053
+"BEN",265,,"non_food_crop",97
+"ZWE",27,"Rice and products","exact_item_map",1886
+"MWI",789,,"non_food_crop",1036
+"MOZ",236,"Soyabeans","exact_item_map",1320
+"CPV",403,"Vegetables","category_fallback",280
+"DJI",394,"Vegetables","category_fallback",526
+"MWI",723,"Spices","spice_group_map",1090
+"BFA",222,"Nuts and products","nut_group_map",177
+"ZWE",372,"Vegetables","category_fallback",1885
+"ZWE",600,"Fruits - Excluding Wine","category_fallback",1876
+"GAB",388,"Vegetables","category_fallback",709
+"DJI",401,"Vegetables","category_fallback",511
+"ZWE",526,"Fruits - Excluding Wine","category_fallback",1866
+"ETH",417,"Vegetables","fresh_legume_as_vegetable",663
+"KEN",417,"Vegetables","fresh_legume_as_vegetable",829
+"CPV",394,"Vegetables","category_fallback",284
+"ZWE",558,"Fruits - Excluding Wine","category_fallback",1914
+"CPV",156,"Sugar cane","exact_item_map",287
+"BEN",687,"Pepper","exact_item_map",98
+"CPV",689,"Pimento","exact_item_map",288
+"TGO",265,,"non_food_crop",1684
+"CPV",426,"Vegetables","category_fallback",290
+"MWI",687,"Pepper","exact_item_map",1063
+"ZWE",236,"Soyabeans","exact_item_map",1846
+"KEN",702,"Spices","spice_group_map",805
+"ZWE",667,"Tea (including mate)","exact_item_map",1907
+"DJI",397,"Vegetables","category_fallback",520
+"ZWE",234,"Nuts and products","nut_group_map",1857
+"DJI",358,"Vegetables","category_fallback",518
+"CPV",567,"Vegetables","category_fallback",295
+"MWI",406,"Vegetables","category_fallback",1025
+"CIV",236,"Soyabeans","exact_item_map",241
+"CPV",397,"Vegetables","category_fallback",282
+"CPV",372,"Vegetables","category_fallback",278
+"TGO",702,"Spices","spice_group_map",1691
+"GAB",399,"Vegetables","category_fallback",729
+"KEN",414,"Vegetables","fresh_legume_as_vegetable",855
+"BEN",656,"Coffee and products","exact_item_map",120
+"ZWE",692,"Spices","spice_group_map",1861
+"KEN",366,"Vegetables","category_fallback",810
+"ZWE",687,"Pepper","exact_item_map",1901
+"BEN",116,"Potatoes and products","exact_item_map",107
+"ZMB",687,"Pepper","exact_item_map",1814
+"MWI",702,"Spices","spice_group_map",1034
+"KEN",692,"Spices","spice_group_map",866
+"MWI",711,"Spices","spice_group_map",1039
+"KEN",234,"Nuts and products","nut_group_map",846
+"KEN",711,"Spices","spice_group_map",833
+"UGA",789,,"non_food_crop",1768
+"ZMB",667,"Tea (including mate)","exact_item_map",1830
+"KEN",809,,"non_food_crop",852
+"BFA",414,"Vegetables","fresh_legume_as_vegetable",163
+"CPV",406,"Vegetables","category_fallback",289
+"BFA",723,"Spices","spice_group_map",186
+"MWI",692,"Spices","spice_group_map",1080
+"ZMB",826,,"non_food_crop",1812
+"ZWE",414,"Vegetables","fresh_legume_as_vegetable",1887
+"GAB",211,"Pulses","pulse_group_map",723
+"ZWE",417,"Vegetables","fresh_legume_as_vegetable",1874
+"GMB",217,"Nuts and products","nut_group_map",741
+"KEN",420,"Vegetables","fresh_legume_as_vegetable",799
+"BEN",826,,"non_food_crop",102
+"ZWE",420,"Vegetables","fresh_legume_as_vegetable",1881
+"ZWE",191,"Pulses","pulse_group_map",1837
+"KEN",720,"Spices","spice_group_map",869
+"MWI",197,"Pulses","pulse_group_map",1073
+"MWI",667,"Tea (including mate)","exact_item_map",1037
+"TGO",217,"Nuts and products","nut_group_map",1669
+"KEN",723,"Spices","spice_group_map",842
+"NAM",687,"Pepper","exact_item_map",1353
+"MWI",423,"Vegetables","fresh_legume_as_vegetable",1030
+"MUS",156,"Sugar cane","exact_item_map",1194
+"MWI",656,"Coffee and products","exact_item_map",1031
+"NAM",176,"Pulses","pulse_group_map",1336
+"MDG",156,"Sugar cane","exact_item_map",988
+"MWI",417,"Vegetables","fresh_legume_as_vegetable",1066
+"MWI",420,"Vegetables","fresh_legume_as_vegetable",1089
+"MDG",463,"Vegetables","category_fallback",994
+"MWI",217,"Nuts and products","nut_group_map",1047
+"MDG",572,"Fruits - Excluding Wine","category_fallback",1001
+"MUS",486,"Fruits - Excluding Wine","category_fallback",1180
+"MUS",394,"Vegetables","category_fallback",1185
+"MDG",388,"Vegetables","category_fallback",1002
+"MDG",507,"Fruits - Excluding Wine","category_fallback",1004
+"MUS",388,"Vegetables","category_fallback",1174
+"MUS",574,"Fruits - Excluding Wine","category_fallback",1198
+"MUS",619,"Fruits - Excluding Wine","category_fallback",1190
+"MUS",358,"Vegetables","category_fallback",1181
+"MDG",358,"Vegetables","category_fallback",975
+"MUS",403,"Vegetables","category_fallback",1193
+"MUS",397,"Vegetables","category_fallback",1191
+"MUS",426,"Vegetables","category_fallback",1175
+"MDG",403,"Vegetables","category_fallback",987
+"MUS",446,"Vegetables","category_fallback",1188
+"MUS",463,"Vegetables","category_fallback",1179
+"MUS",399,"Vegetables","category_fallback",1172
+"MUS",249,"Coconuts - Incl Copra","exact_item_map",1173
+"MUS",372,"Vegetables","category_fallback",1189
+"MUS",667,"Tea (including mate)","exact_item_map",1167
+"MUS",401,"Vegetables","category_fallback",1177
+"MDG",526,"Fruits - Excluding Wine","category_fallback",993
+"MDG",234,"Nuts and products","nut_group_map",961
+"MUS",393,"Vegetables","category_fallback",1178
+"MUS",56,"Maize and products","exact_item_map",1168
+"MDG",693,"Spices","spice_group_map",977
+"SEN",567,"Vegetables","category_fallback",1483
+"MDG",406,"Vegetables","category_fallback",980
+"MUS",430,"Vegetables","category_fallback",1170
+"MUS",414,"Vegetables","fresh_legume_as_vegetable",1192
+"MUS",720,"Spices","spice_group_map",1183
+"MDG",414,"Vegetables","fresh_legume_as_vegetable",982
+"SEN",403,"Vegetables","category_fallback",1484
+"SEN",156,"Sugar cane","exact_item_map",1490
+"MDG",401,"Vegetables","category_fallback",962
+"MDG",723,"Spices","spice_group_map",1020
+"MDG",720,"Spices","spice_group_map",1021
+"MUS",407,"Vegetables","category_fallback",1199
+"MDG",393,"Vegetables","category_fallback",978
+"SEN",388,"Vegetables","category_fallback",1477
+"SEN",358,"Vegetables","category_fallback",1501
+"MUS",723,"Spices","spice_group_map",1196
+"COD",125,"Cassava and products","exact_item_map",460
+"SEN",568,"Vegetables","category_fallback",1506
+"SEN",426,"Vegetables","category_fallback",1505
+"SEN",486,"Fruits - Excluding Wine","category_fallback",1475
+"SEN",430,"Vegetables","category_fallback",1489
+"MAR",44,"Barley and products","exact_item_map",1285
+"SEN",394,"Vegetables","category_fallback",1494
+"MAR",15,"Wheat and products","exact_item_map",1257
+"MAR",157,"Sugar beet","exact_item_map",1283
+"MAR",260,"Olives (including preserved)","exact_item_map",1238
+"TUN",260,"Olives (including preserved)","exact_item_map",1755
+"SEN",689,"Pimento","exact_item_map",1487
+"MAR",495,"Fruits - Excluding Wine","category_fallback",1219
+"SEN",399,"Vegetables","category_fallback",1470
+"MAR",490,"Fruits - Excluding Wine","category_fallback",1249
+"MAR",515,"Fruits - Excluding Wine","category_fallback",1277
+"MAR",560,"Fruits - Excluding Wine","category_fallback",1209
+"MAR",156,"Sugar cane","exact_item_map",1275
+"MUS",223,"Nuts and products","nut_group_map",1182
+"NGA",619,"Fruits - Excluding Wine","category_fallback",1446
+"TUN",388,"Vegetables","category_fallback",1717
+"TUN",577,"Fruits - Excluding Wine","category_fallback",1748
+"MAR",403,"Vegetables","category_fallback",1259
+"ETH",116,"Potatoes and products","exact_item_map",639
+"GHA",661,"Cocoa Beans and products","exact_item_map",770
+"SEN",56,"Maize and products","exact_item_map",1478
+"MAR",486,"Fruits - Excluding Wine","category_fallback",1262
+"MAR",27,"Rice and products","exact_item_map",1280
+"EGY",463,"Vegetables","category_fallback",598
+"MAR",544,"Fruits - Excluding Wine","category_fallback",1236
+"MAR",569,"Fruits - Excluding Wine","category_fallback",1256
+"NGA",401,"Vegetables","category_fallback",1402
+"MAR",577,"Fruits - Excluding Wine","category_fallback",1254
+"TUN",116,"Potatoes and products","exact_item_map",1739
+"TUN",515,"Fruits - Excluding Wine","category_fallback",1713
+"MAR",534,"Fruits - Excluding Wine","category_fallback",1251
+"NGA",289,"Sesame seed","exact_item_map",1437
+"TUN",15,"Wheat and products","exact_item_map",1733
+"MAR",552,"Fruits - Excluding Wine","category_fallback",1231
+"CMR",137,"Yams","exact_item_map",307
+"TUN",567,"Vegetables","category_fallback",1719
+"TUN",560,"Fruits - Excluding Wine","category_fallback",1726
+"MAR",526,"Fruits - Excluding Wine","category_fallback",1205
+"MAR",536,"Fruits - Excluding Wine","category_fallback",1290
+"TUN",619,"Fruits - Excluding Wine","category_fallback",1756
+"TUN",490,"Fruits - Excluding Wine","category_fallback",1758
+"MAR",394,"Vegetables","category_fallback",1201
+"MAR",619,"Fruits - Excluding Wine","category_fallback",1235
+"MAR",221,"Nuts and products","nut_group_map",1288
+"DZA",495,"Fruits - Excluding Wine","category_fallback",28
+"TUN",534,"Fruits - Excluding Wine","category_fallback",1757
+"TUN",512,"Fruits - Excluding Wine","category_fallback",1703
+"TUN",44,"Barley and products","exact_item_map",1716
+"BFA",289,"Sesame seed","exact_item_map",193
+"TUN",403,"Vegetables","category_fallback",1697
+"MAR",572,"Fruits - Excluding Wine","category_fallback",1207
+"MAR",267,"Oilcrops, Other","exact_item_map",1270
+"TUN",157,"Sugar beet","exact_item_map",1722
+"MOZ",211,"Pulses","pulse_group_map",1295
+"MAR",401,"Vegetables","category_fallback",1204
+"MDG",56,"Maize and products","exact_item_map",971
+"EGY",426,"Vegetables","category_fallback",602
+"MAR",56,"Maize and products","exact_item_map",1265
+"NGA",328,,"non_food_crop",1407
+"DZA",526,"Fruits - Excluding Wine","category_fallback",20
+"TUN",526,"Fruits - Excluding Wine","category_fallback",1764
+"MAR",75,"Oats","exact_item_map",1258
+"TUN",603,"Fruits - Excluding Wine","category_fallback",1730
+"MAR",547,"Fruits - Excluding Wine","category_fallback",1216
+"MAR",210,"Pulses","pulse_group_map",1250
+"MAR",497,"Fruits - Excluding Wine","category_fallback",1252
+"TUN",507,"Fruits - Excluding Wine","category_fallback",1700
+"MAR",523,"Fruits - Excluding Wine","category_fallback",1248
+"TUN",495,"Fruits - Excluding Wine","category_fallback",1721
+"MAR",531,"Fruits - Excluding Wine","category_fallback",1224
+"CMR",79,"Millet and products","exact_item_map",333
+"MAR",181,"Pulses","pulse_group_map",1282
+"MAR",242,"Groundnuts","exact_item_map",1261
+"DZA",497,"Fruits - Excluding Wine","category_fallback",50
+"TUN",497,"Fruits - Excluding Wine","category_fallback",1736
+"CMR",236,"Soyabeans","exact_item_map",338
+"COM",486,"Fruits - Excluding Wine","category_fallback",397
+"MAR",417,"Vegetables","fresh_legume_as_vegetable",1287
+"TUN",536,"Fruits - Excluding Wine","category_fallback",1767
+"TUN",521,"Fruits - Excluding Wine","category_fallback",1704
+"MAR",521,"Fruits - Excluding Wine","category_fallback",1268
+"TUN",397,"Vegetables","category_fallback",1734
+"COG",486,"Fruits - Excluding Wine","category_fallback",419
+"BFA",687,"Pepper","exact_item_map",179
+"MAR",191,"Pulses","pulse_group_map",1263
+"NGA",94,"Cereals, other","exact_item_map",1427
+"LBY",490,"Fruits - Excluding Wine","category_fallback",932
+"COD",136,"Roots, Other","exact_item_map",462
+"MAR",393,"Vegetables","category_fallback",1269
+"CIV",122,"Sweet potatoes","exact_item_map",230
+"MAR",512,"Fruits - Excluding Wine","category_fallback",1255
+"MAR",187,"Pulses","pulse_group_map",1272
+"UGA",619,"Fruits - Excluding Wine","category_fallback",1774
+"MAR",711,"Spices","spice_group_map",1273
+"MLI",289,"Sesame seed","exact_item_map",1127
+"MAR",270,"Rape and Mustardseed","exact_item_map",1220
+"TUN",569,"Fruits - Excluding Wine","category_fallback",1737
+"TUN",689,"Pimento","exact_item_map",1740
+"MAR",79,"Millet and products","exact_item_map",1206
+"MOZ",339,"Oilcrops, Other","exact_item_map",1292
+"BFA",116,"Potatoes and products","exact_item_map",164
+"TUN",328,,"non_food_crop",1727
+"MAR",108,"Cereals, other","exact_item_map",1202
+"TUN",544,"Fruits - Excluding Wine","category_fallback",1732
+"TUN",270,"Rape and Mustardseed","exact_item_map",1707
+"ETH",426,"Vegetables","category_fallback",704
+"TUN",267,"Oilcrops, Other","exact_item_map",1731
+"MAR",406,"Vegetables","category_fallback",1226
+"TUN",333,"Oilcrops, Other","exact_item_map",1699
+"MAR",201,"Pulses","pulse_group_map",1234
+"MAR",600,"Fruits - Excluding Wine","category_fallback",1217
+"TUN",541,"Fruits - Excluding Wine","category_fallback",1762
+"MAR",83,"Sorghum and products","exact_item_map",1260
+"TZA",191,"Pulses","pulse_group_map",1644
+"MAR",122,"Sweet potatoes","exact_item_map",1244
+"DZA",531,"Fruits - Excluding Wine","category_fallback",16
+"MAR",71,"Rye and products","exact_item_map",1246
+"MAR",222,"Nuts and products","nut_group_map",1233
+"TUN",523,"Fruits - Excluding Wine","category_fallback",1701
+"MAR",558,"Fruits - Excluding Wine","category_fallback",1274
+"MOZ",149,"Roots, Other","exact_item_map",1293
+"MAR",723,"Spices","spice_group_map",1210
+"TUN",531,"Fruits - Excluding Wine","category_fallback",1746
+"EGY",195,"Pulses","pulse_group_map",539
+"MAR",407,"Vegetables","category_fallback",1240
+"MAR",339,"Oilcrops, Other","exact_item_map",1281
+"MAR",603,"Fruits - Excluding Wine","category_fallback",1266
+"MRT",116,"Potatoes and products","exact_item_map",1157
+"MAR",236,"Soyabeans","exact_item_map",1247
+"TZA",265,,"non_food_crop",1642
+"MAR",289,"Sesame seed","exact_item_map",1267
+"MAR",789,,"non_food_crop",1218
+"MAR",328,,"non_food_crop",1245
+"NER",108,"Cereals, other","exact_item_map",1398
+"MDG",521,"Fruits - Excluding Wine","category_fallback",959
+"MAR",507,"Fruits - Excluding Wine","category_fallback",1271
+"MAR",571,"Fruits - Excluding Wine","category_fallback",1242
+"MAR",265,,"non_food_crop",1228
+"MAR",541,"Fruits - Excluding Wine","category_fallback",1211
+"TUN",554,"Fruits - Excluding Wine","category_fallback",1712
+"GHA",656,"Coffee and products","exact_item_map",783
+"CMR",15,"Wheat and products","exact_item_map",313
+"AGO",661,"Cocoa Beans and products","exact_item_map",68
+"TUN",558,"Fruits - Excluding Wine","category_fallback",1751
+"MAR",101,"Cereals, other","exact_item_map",1243
+"CPV",619,"Fruits - Excluding Wine","category_fallback",293
+"TUN",572,"Fruits - Excluding Wine","category_fallback",1744
+"MOZ",495,"Fruits - Excluding Wine","category_fallback",1321
+"EGY",187,"Pulses","pulse_group_map",543
+"MAR",754,,"non_food_crop",1241
+"LBY",181,"Pulses","pulse_group_map",927
+"CMR",339,"Oilcrops, Other","exact_item_map",327
+"TUN",592,"Fruits - Excluding Wine","category_fallback",1752
+"MAR",149,"Roots, Other","exact_item_map",1227
+"CMR",220,"Nuts and products","nut_group_map",297
+"CMR",569,"Fruits - Excluding Wine","category_fallback",342
+"MAR",367,"Vegetables","category_fallback",1212
+"MAR",223,"Nuts and products","nut_group_map",1213
+"STP",693,"Spices","spice_group_map",1462
+"GHA",75,"Oats","exact_item_map",785
+"MDG",702,"Spices","spice_group_map",983
+"DZA",221,"Nuts and products","nut_group_map",55
+"DZA",515,"Fruits - Excluding Wine","category_fallback",34
+"DZA",366,"Vegetables","category_fallback",1
+"DZA",486,"Fruits - Excluding Wine","category_fallback",56
+"DZA",44,"Barley and products","exact_item_map",8
+"DZA",176,"Pulses","pulse_group_map",26
+"DZA",181,"Pulses","pulse_group_map",58
+"DZA",420,"Vegetables","fresh_legume_as_vegetable",41
+"DZA",358,"Vegetables","category_fallback",2
+"DZA",426,"Vegetables","category_fallback",51
+"DZA",393,"Vegetables","category_fallback",22
+"DZA",191,"Pulses","pulse_group_map",19
+"DZA",689,"Pimento","exact_item_map",32
+"DZA",401,"Vegetables","category_fallback",7
+"DZA",397,"Vegetables","category_fallback",33
+"DZA",577,"Fruits - Excluding Wine","category_fallback",45
+"DZA",399,"Vegetables","category_fallback",24
+"DZA",569,"Fruits - Excluding Wine","category_fallback",48
+"DZA",560,"Fruits - Excluding Wine","category_fallback",47
+"DZA",406,"Vegetables","category_fallback",35
+"DZA",242,"Groundnuts","exact_item_map",12
+"DZA",201,"Pulses","pulse_group_map",3
+"DZA",461,"Miscellaneous","exact_item_map",44
+"DZA",56,"Maize and products","exact_item_map",23
+"DZA",75,"Oats","exact_item_map",13
+"DZA",260,"Olives (including preserved)","exact_item_map",38
+"DZA",403,"Vegetables","category_fallback",18
+"DZA",402,"Vegetables","category_fallback",27
+"DZA",490,"Fruits - Excluding Wine","category_fallback",53
+"DZA",414,"Vegetables","fresh_legume_as_vegetable",59
+"DZA",512,"Fruits - Excluding Wine","category_fallback",30
+"DZA",619,"Fruits - Excluding Wine","category_fallback",37
+"DZA",211,"Pulses","pulse_group_map",10
+"DZA",541,"Fruits - Excluding Wine","category_fallback",21
+"DZA",463,"Vegetables","category_fallback",42
+"DZA",534,"Fruits - Excluding Wine","category_fallback",57
+"DZA",521,"Fruits - Excluding Wine","category_fallback",31
+"DZA",187,"Pulses","pulse_group_map",49
+"DZA",417,"Vegetables","fresh_legume_as_vegetable",36
+"DZA",536,"Fruits - Excluding Wine","category_fallback",14
+"DZA",507,"Fruits - Excluding Wine","category_fallback",25
+"DZA",116,"Potatoes and products","exact_item_map",29
+"DZA",394,"Vegetables","category_fallback",43
+"DZA",523,"Fruits - Excluding Wine","category_fallback",54
+"DZA",270,"Rape and Mustardseed","exact_item_map",4
+"DZA",27,"Rice and products","exact_item_map",17
+"DZA",328,,"non_food_crop",52
+"DZA",83,"Sorghum and products","exact_item_map",6
+"DZA",267,"Oilcrops, Other","exact_item_map",9
+"DZA",388,"Vegetables","category_fallback",15
+"DZA",97,"Cereals, other","exact_item_map",39
+"DZA",826,,"non_food_crop",46
+"DZA",205,"Pulses","pulse_group_map",5
+"DZA",567,"Vegetables","category_fallback",40
+"DZA",15,"Wheat and products","exact_item_map",11
+"AGO",176,"Pulses","pulse_group_map",71
+"AGO",217,"Nuts and products","nut_group_map",77
+"AGO",125,"Cassava and products","exact_item_map",63
+"AGO",265,,"non_food_crop",84
+"AGO",656,"Coffee and products","exact_item_map",86
+"AGO",242,"Groundnuts","exact_item_map",64
+"AGO",782,,"non_food_crop",88
+"AGO",56,"Maize and products","exact_item_map",93
+"AGO",79,"Millet and products","exact_item_map",89
+"AGO",254,,"processing_conversion_missing",65
+"AGO",619,"Fruits - Excluding Wine","category_fallback",91
+"AGO",116,"Potatoes and products","exact_item_map",60
+"AGO",27,"Rice and products","exact_item_map",70
+"AGO",328,,"non_food_crop",73
+"AGO",289,"Sesame seed","exact_item_map",72
+"AGO",789,,"non_food_crop",83
+"AGO",83,"Sorghum and products","exact_item_map",81
+"AGO",236,"Soyabeans","exact_item_map",62
+"AGO",267,"Oilcrops, Other","exact_item_map",75
+"AGO",122,"Sweet potatoes","exact_item_map",61
+"AGO",826,,"non_food_crop",78
+"AGO",15,"Wheat and products","exact_item_map",67
+"BFA",221,"Nuts and products","nut_group_map",170
+"BFA",203,"Pulses","pulse_group_map",192
+"BFA",217,"Nuts and products","nut_group_map",162
+"BFA",125,"Cassava and products","exact_item_map",157
+"BFA",195,"Pulses","pulse_group_map",172
+"BFA",94,"Cereals, other","exact_item_map",158
+"BFA",242,"Groundnuts","exact_item_map",185
+"BFA",263,"Oilcrops, Other","exact_item_map",165
+"BFA",56,"Maize and products","exact_item_map",182
+"BFA",79,"Millet and products","exact_item_map",171
+"BFA",211,"Pulses","pulse_group_map",178
+"BFA",328,,"non_food_crop",173
+"BFA",83,"Sorghum and products","exact_item_map",168
+"BFA",236,"Soyabeans","exact_item_map",180
+"BFA",122,"Sweet potatoes","exact_item_map",176
+"BFA",826,,"non_food_crop",191
+"BFA",137,"Yams","exact_item_map",159
+"BDI",176,"Pulses","pulse_group_map",208
+"BDI",125,"Cassava and products","exact_item_map",195
+"BDI",108,"Cereals, other","exact_item_map",205
+"BDI",656,"Coffee and products","exact_item_map",214
+"BDI",242,"Groundnuts","exact_item_map",196
+"BDI",56,"Maize and products","exact_item_map",217
+"BDI",79,"Millet and products","exact_item_map",198
+"BDI",254,,"processing_conversion_missing",194
+"BDI",619,"Fruits - Excluding Wine","category_fallback",216
+"BDI",187,"Pulses","pulse_group_map",215
+"BDI",197,"Pulses","pulse_group_map",212
+"BDI",116,"Potatoes and products","exact_item_map",201
+"BDI",27,"Rice and products","exact_item_map",199
+"BDI",328,,"non_food_crop",203
+"BDI",83,"Sorghum and products","exact_item_map",202
+"BDI",236,"Soyabeans","exact_item_map",211
+"BDI",122,"Sweet potatoes","exact_item_map",206
+"BDI",136,"Roots, Other","exact_item_map",218
+"BDI",667,"Tea (including mate)","exact_item_map",210
+"BDI",826,,"non_food_crop",197
+"BDI",15,"Wheat and products","exact_item_map",204
+"BDI",137,"Yams","exact_item_map",209
+"CPV",486,"Fruits - Excluding Wine","category_fallback",276
+"CPV",125,"Cassava and products","exact_item_map",291
+"CPV",265,,"non_food_crop",273
+"CPV",656,"Coffee and products","exact_item_map",292
+"CPV",56,"Maize and products","exact_item_map",279
+"CPV",571,"Fruits - Excluding Wine","category_fallback",283
+"CPV",211,"Pulses","pulse_group_map",285
+"CPV",116,"Potatoes and products","exact_item_map",294
+"CPV",122,"Sweet potatoes","exact_item_map",277
+"CMR",526,"Fruits - Excluding Wine","category_fallback",315
+"CMR",572,"Fruits - Excluding Wine","category_fallback",335
+"CMR",203,"Pulses","pulse_group_map",328
+"CMR",176,"Pulses","pulse_group_map",319
+"CMR",181,"Pulses","pulse_group_map",320
+"CMR",125,"Cassava and products","exact_item_map",304
+"CMR",459,"Miscellaneous","exact_item_map",353
+"CMR",689,"Pimento","exact_item_map",355
+"CMR",401,"Vegetables","category_fallback",337
+"CMR",661,"Cocoa Beans and products","exact_item_map",311
+"CMR",249,"Coconuts - Incl Copra","exact_item_map",334
+"CMR",656,"Coffee and products","exact_item_map",356
+"CMR",195,"Pulses","pulse_group_map",323
+"CMR",397,"Vegetables","category_fallback",343
+"CMR",577,"Fruits - Excluding Wine","category_fallback",361
+"CMR",149,"Roots, Other","exact_item_map",309
+"CMR",720,"Spices","spice_group_map",349
+"CMR",242,"Groundnuts","exact_item_map",305
+"CMR",225,"Nuts and products","nut_group_map",301
+"CMR",780,,"non_food_crop",339
+"CMR",224,"Miscellaneous","category_fallback",299
+"CMR",56,"Maize and products","exact_item_map",347
+"CMR",571,"Fruits - Excluding Wine","category_fallback",344
+"CMR",299,"Vegetables","category_fallback",321
+"CMR",254,,"processing_conversion_missing",310
+"CMR",430,"Vegetables","category_fallback",325
+"CMR",414,"Vegetables","fresh_legume_as_vegetable",318
+"CMR",619,"Fruits - Excluding Wine","category_fallback",351
+"CMR",234,"Nuts and products","nut_group_map",303
+"CMR",211,"Pulses","pulse_group_map",331
+"CMR",541,"Fruits - Excluding Wine","category_fallback",332
+"CMR",534,"Fruits - Excluding Wine","category_fallback",352
+"CMR",687,"Pepper","exact_item_map",354
+"CMR",536,"Fruits - Excluding Wine","category_fallback",317
+"CMR",116,"Potatoes and products","exact_item_map",296
+"CMR",394,"Vegetables","category_fallback",341
+"CMR",27,"Rice and products","exact_item_map",316
+"CMR",289,"Sesame seed","exact_item_map",346
+"CMR",83,"Sorghum and products","exact_item_map",360
+"CMR",122,"Sweet potatoes","exact_item_map",300
+"CMR",136,"Roots, Other","exact_item_map",306
+"CMR",667,"Tea (including mate)","exact_item_map",326
+"CMR",826,,"non_food_crop",348
+"CAF",572,"Fruits - Excluding Wine","category_fallback",363
+"CAF",486,"Fruits - Excluding Wine","category_fallback",380
+"CAF",125,"Cassava and products","exact_item_map",366
+"CAF",689,"Pimento","exact_item_map",389
+"CAF",661,"Cocoa Beans and products","exact_item_map",384
+"CAF",656,"Coffee and products","exact_item_map",386
+"CAF",242,"Groundnuts","exact_item_map",382
+"CAF",782,,"non_food_crop",374
+"CAF",497,"Fruits - Excluding Wine","category_fallback",388
+"CAF",56,"Maize and products","exact_item_map",393
+"CAF",571,"Fruits - Excluding Wine","category_fallback",378
+"CAF",299,"Vegetables","category_fallback",387
+"CAF",79,"Millet and products","exact_item_map",376
+"CAF",254,,"processing_conversion_missing",381
+"CAF",490,"Fruits - Excluding Wine","category_fallback",370
+"CAF",339,"Oilcrops, Other","exact_item_map",392
+"CAF",211,"Pulses","pulse_group_map",362
+"CAF",463,"Vegetables","category_fallback",377
+"CAF",574,"Fruits - Excluding Wine","category_fallback",379
+"CAF",489,"Fruits - Excluding Wine","category_fallback",391
+"CAF",507,"Fruits - Excluding Wine","category_fallback",369
+"CAF",116,"Potatoes and products","exact_item_map",364
+"CAF",394,"Vegetables","category_fallback",365
+"CAF",27,"Rice and products","exact_item_map",372
+"CAF",328,,"non_food_crop",373
+"CAF",789,,"non_food_crop",375
+"CAF",83,"Sorghum and products","exact_item_map",385
+"CAF",156,"Sugar cane","exact_item_map",371
+"CAF",136,"Roots, Other","exact_item_map",367
+"CAF",826,,"non_food_crop",390
+"CAF",137,"Yams","exact_item_map",368
+"COM",125,"Cassava and products","exact_item_map",399
+"COM",698,"Cloves","exact_item_map",409
+"COM",661,"Cocoa Beans and products","exact_item_map",412
+"COM",249,"Coconuts - Incl Copra","exact_item_map",394
+"COM",656,"Coffee and products","exact_item_map",413
+"COM",242,"Groundnuts","exact_item_map",400
+"COM",56,"Maize and products","exact_item_map",414
+"COM",402,"Vegetables","category_fallback",403
+"COM",619,"Fruits - Excluding Wine","category_fallback",415
+"COM",211,"Pulses","pulse_group_map",406
+"COM",723,"Spices","spice_group_map",411
+"COM",197,"Pulses","pulse_group_map",405
+"COM",116,"Potatoes and products","exact_item_map",395
+"COM",27,"Rice and products","exact_item_map",410
+"COM",122,"Sweet potatoes","exact_item_map",398
+"COM",136,"Roots, Other","exact_item_map",401
+"COM",692,"Spices","spice_group_map",404
+"COM",137,"Yams","exact_item_map",402
+"COG",176,"Pulses","pulse_group_map",426
+"COG",125,"Cassava and products","exact_item_map",424
+"COG",108,"Cereals, other","exact_item_map",416
+"COG",661,"Cocoa Beans and products","exact_item_map",442
+"COG",656,"Coffee and products","exact_item_map",447
+"COG",149,"Roots, Other","exact_item_map",428
+"COG",242,"Groundnuts","exact_item_map",445
+"COG",407,"Vegetables","category_fallback",443
+"COG",56,"Maize and products","exact_item_map",441
+"COG",299,"Vegetables","category_fallback",434
+"COG",79,"Millet and products","exact_item_map",450
+"COG",254,,"processing_conversion_missing",429
+"COG",430,"Vegetables","category_fallback",449
+"COG",490,"Fruits - Excluding Wine","category_fallback",423
+"COG",414,"Vegetables","fresh_legume_as_vegetable",452
+"COG",619,"Fruits - Excluding Wine","category_fallback",448
+"COG",187,"Pulses","pulse_group_map",433
+"COG",574,"Fruits - Excluding Wine","category_fallback",455
+"COG",116,"Potatoes and products","exact_item_map",418
+"COG",27,"Rice and products","exact_item_map",431
+"COG",289,"Sesame seed","exact_item_map",453
+"COG",122,"Sweet potatoes","exact_item_map",420
+"COG",495,"Fruits - Excluding Wine","category_fallback",444
+"COG",388,"Vegetables","category_fallback",422
+"COG",826,,"non_food_crop",439
+"COG",137,"Yams","exact_item_map",427
+"COD",203,"Pulses","pulse_group_map",484
+"COD",486,"Fruits - Excluding Wine","category_fallback",501
+"COD",44,"Barley and products","exact_item_map",499
+"COD",176,"Pulses","pulse_group_map",473
+"COD",689,"Pimento","exact_item_map",494
+"COD",661,"Cocoa Beans and products","exact_item_map",467
+"COD",656,"Coffee and products","exact_item_map",497
+"COD",195,"Pulses","pulse_group_map",480
+"COD",149,"Roots, Other","exact_item_map",466
+"COD",242,"Groundnuts","exact_item_map",463
+"COD",782,,"non_food_crop",498
+"COD",56,"Maize and products","exact_item_map",508
+"COD",299,"Vegetables","category_fallback",490
+"COD",79,"Millet and products","exact_item_map",507
+"COD",254,,"processing_conversion_missing",465
+"COD",339,"Oilcrops, Other","exact_item_map",482
+"COD",211,"Pulses","pulse_group_map",474
+"COD",723,"Spices","spice_group_map",479
+"COD",187,"Pulses","pulse_group_map",476
+"COD",197,"Pulses","pulse_group_map",470
+"COD",489,"Fruits - Excluding Wine","category_fallback",491
+"COD",116,"Potatoes and products","exact_item_map",458
+"COD",27,"Rice and products","exact_item_map",502
+"COD",328,,"non_food_crop",477
+"COD",289,"Sesame seed","exact_item_map",496
+"COD",83,"Sorghum and products","exact_item_map",506
+"COD",236,"Soyabeans","exact_item_map",481
+"COD",122,"Sweet potatoes","exact_item_map",459
+"COD",667,"Tea (including mate)","exact_item_map",469
+"COD",826,,"non_food_crop",493
+"COD",15,"Wheat and products","exact_item_map",468
+"COD",137,"Yams","exact_item_map",464
+"CIV",221,"Nuts and products","nut_group_map",257
+"CIV",176,"Pulses","pulse_group_map",262
+"CIV",217,"Nuts and products","nut_group_map",253
+"CIV",125,"Cassava and products","exact_item_map",264
+"CIV",661,"Cocoa Beans and products","exact_item_map",252
+"CIV",656,"Coffee and products","exact_item_map",247
+"CIV",149,"Roots, Other","exact_item_map",226
+"CIV",94,"Cereals, other","exact_item_map",231
+"CIV",242,"Groundnuts","exact_item_map",269
+"CIV",224,"Miscellaneous","category_fallback",260
+"CIV",56,"Maize and products","exact_item_map",259
+"CIV",571,"Fruits - Excluding Wine","category_fallback",271
+"CIV",79,"Millet and products","exact_item_map",242
+"CIV",254,,"processing_conversion_missing",256
+"CIV",430,"Vegetables","category_fallback",263
+"CIV",234,"Nuts and products","nut_group_map",245
+"CIV",339,"Oilcrops, Other","exact_item_map",222
+"CIV",211,"Pulses","pulse_group_map",234
+"CIV",723,"Spices","spice_group_map",235
+"CIV",603,"Fruits - Excluding Wine","category_fallback",232
+"CIV",600,"Fruits - Excluding Wine","category_fallback",258
+"CIV",687,"Pepper","exact_item_map",224
+"CIV",489,"Fruits - Excluding Wine","category_fallback",268
+"CIV",328,,"non_food_crop",233
+"CIV",289,"Sesame seed","exact_item_map",236
+"CIV",83,"Sorghum and products","exact_item_map",267
+"CIV",136,"Roots, Other","exact_item_map",249
+"CIV",826,,"non_food_crop",225
+"CIV",137,"Yams","exact_item_map",250
+"DJI",176,"Pulses","pulse_group_map",515
+"DJI",689,"Pimento","exact_item_map",524
+"DJI",577,"Fruits - Excluding Wine","category_fallback",522
+"DJI",497,"Fruits - Excluding Wine","category_fallback",525
+"DJI",372,"Vegetables","category_fallback",517
+"DJI",56,"Maize and products","exact_item_map",530
+"DJI",571,"Fruits - Excluding Wine","category_fallback",516
+"DJI",490,"Fruits - Excluding Wine","category_fallback",523
+"DJI",603,"Fruits - Excluding Wine","category_fallback",528
+"DJI",156,"Sugar cane","exact_item_map",513
+"DJI",495,"Fruits - Excluding Wine","category_fallback",510
+"EGY",711,"Spices","spice_group_map",597
+"EGY",515,"Fruits - Excluding Wine","category_fallback",594
+"EGY",526,"Fruits - Excluding Wine","category_fallback",566
+"EGY",366,"Vegetables","category_fallback",577
+"EGY",572,"Fruits - Excluding Wine","category_fallback",576
+"EGY",486,"Fruits - Excluding Wine","category_fallback",579
+"EGY",44,"Barley and products","exact_item_map",545
+"EGY",176,"Pulses","pulse_group_map",535
+"EGY",181,"Pulses","pulse_group_map",541
+"EGY",420,"Vegetables","fresh_legume_as_vegetable",603
+"EGY",358,"Vegetables","category_fallback",572
+"EGY",568,"Vegetables","category_fallback",551
+"EGY",393,"Vegetables","category_fallback",559
+"EGY",191,"Pulses","pulse_group_map",540
+"EGY",689,"Pimento","exact_item_map",562
+"EGY",401,"Vegetables","category_fallback",565
+"EGY",397,"Vegetables","category_fallback",568
+"EGY",577,"Fruits - Excluding Wine","category_fallback",560
+"EGY",149,"Roots, Other","exact_item_map",585
+"EGY",399,"Vegetables","category_fallback",608
+"EGY",569,"Fruits - Excluding Wine","category_fallback",542
+"EGY",771,,"non_food_crop",575
+"EGY",560,"Fruits - Excluding Wine","category_fallback",605
+"EGY",406,"Vegetables","category_fallback",600
+"EGY",242,"Groundnuts","exact_item_map",574
+"EGY",780,,"non_food_crop",589
+"EGY",497,"Fruits - Excluding Wine","category_fallback",578
+"EGY",201,"Pulses","pulse_group_map",533
+"EGY",372,"Vegetables","category_fallback",580
+"EGY",333,"Oilcrops, Other","exact_item_map",583
+"EGY",210,"Pulses","pulse_group_map",606
+"EGY",56,"Maize and products","exact_item_map",537
+"EGY",571,"Fruits - Excluding Wine","category_fallback",604
+"EGY",430,"Vegetables","category_fallback",571
+"EGY",260,"Olives (including preserved)","exact_item_map",573
+"EGY",403,"Vegetables","category_fallback",586
+"EGY",490,"Fruits - Excluding Wine","category_fallback",593
+"EGY",414,"Vegetables","fresh_legume_as_vegetable",564
+"EGY",512,"Fruits - Excluding Wine","category_fallback",599
+"EGY",619,"Fruits - Excluding Wine","category_fallback",556
+"EGY",234,"Nuts and products","nut_group_map",553
+"EGY",211,"Pulses","pulse_group_map",532
+"EGY",541,"Fruits - Excluding Wine","category_fallback",587
+"EGY",603,"Fruits - Excluding Wine","category_fallback",567
+"EGY",600,"Fruits - Excluding Wine","category_fallback",563
+"EGY",534,"Fruits - Excluding Wine","category_fallback",550
+"EGY",521,"Fruits - Excluding Wine","category_fallback",548
+"EGY",417,"Vegetables","fresh_legume_as_vegetable",582
+"EGY",536,"Fruits - Excluding Wine","category_fallback",544
+"EGY",507,"Fruits - Excluding Wine","category_fallback",581
+"EGY",116,"Potatoes and products","exact_item_map",570
+"EGY",394,"Vegetables","category_fallback",601
+"EGY",523,"Fruits - Excluding Wine","category_fallback",584
+"EGY",27,"Rice and products","exact_item_map",595
+"EGY",71,"Rye and products","exact_item_map",592
+"EGY",328,,"non_food_crop",591
+"EGY",289,"Sesame seed","exact_item_map",534
+"EGY",83,"Sorghum and products","exact_item_map",549
+"EGY",236,"Soyabeans","exact_item_map",607
+"EGY",373,"Vegetables","category_fallback",547
+"EGY",544,"Fruits - Excluding Wine","category_fallback",554
+"EGY",423,"Vegetables","fresh_legume_as_vegetable",536
+"EGY",157,"Sugar beet","exact_item_map",588
+"EGY",156,"Sugar cane","exact_item_map",561
+"EGY",267,"Oilcrops, Other","exact_item_map",552
+"EGY",122,"Sweet potatoes","exact_item_map",596
+"EGY",495,"Fruits - Excluding Wine","category_fallback",546
+"EGY",136,"Roots, Other","exact_item_map",558
+"EGY",388,"Vegetables","category_fallback",569
+"EGY",205,"Pulses","pulse_group_map",555
+"EGY",222,"Nuts and products","nut_group_map",590
+"EGY",567,"Vegetables","category_fallback",557
+"EGY",15,"Wheat and products","exact_item_map",538
+"SWZ",221,"Nuts and products","nut_group_map",627
+"SWZ",572,"Fruits - Excluding Wine","category_fallback",611
+"SWZ",486,"Fruits - Excluding Wine","category_fallback",626
+"SWZ",176,"Pulses","pulse_group_map",620
+"SWZ",195,"Pulses","pulse_group_map",623
+"SWZ",577,"Fruits - Excluding Wine","category_fallback",633
+"SWZ",149,"Roots, Other","exact_item_map",617
+"SWZ",242,"Groundnuts","exact_item_map",616
+"SWZ",56,"Maize and products","exact_item_map",635
+"SWZ",571,"Fruits - Excluding Wine","category_fallback",634
+"SWZ",490,"Fruits - Excluding Wine","category_fallback",629
+"SWZ",512,"Fruits - Excluding Wine","category_fallback",632
+"SWZ",619,"Fruits - Excluding Wine","category_fallback",631
+"SWZ",211,"Pulses","pulse_group_map",624
+"SWZ",536,"Fruits - Excluding Wine","category_fallback",636
+"SWZ",116,"Potatoes and products","exact_item_map",610
+"SWZ",27,"Rice and products","exact_item_map",615
+"SWZ",328,,"non_food_crop",622
+"SWZ",83,"Sorghum and products","exact_item_map",628
+"SWZ",122,"Sweet potatoes","exact_item_map",614
+"SWZ",495,"Fruits - Excluding Wine","category_fallback",630
+"SWZ",826,,"non_food_crop",621
+"SWZ",15,"Wheat and products","exact_item_map",618
+"ETH",711,"Spices","spice_group_map",665
+"ETH",44,"Barley and products","exact_item_map",685
+"ETH",108,"Cereals, other","exact_item_map",637
+"ETH",689,"Pimento","exact_item_map",658
+"ETH",656,"Coffee and products","exact_item_map",703
+"ETH",560,"Fruits - Excluding Wine","category_fallback",700
+"ETH",242,"Groundnuts","exact_item_map",645
+"ETH",677,"Miscellaneous","category_fallback",652
+"ETH",782,,"non_food_crop",654
+"ETH",497,"Fruits - Excluding Wine","category_fallback",674
+"ETH",372,"Vegetables","category_fallback",691
+"ETH",333,"Oilcrops, Other","exact_item_map",682
+"ETH",571,"Fruits - Excluding Wine","category_fallback",692
+"ETH",79,"Millet and products","exact_item_map",673
+"ETH",292,"Oilcrops, Other","category_fallback",667
+"ETH",702,"Spices","spice_group_map",693
+"ETH",75,"Oats","exact_item_map",701
+"ETH",490,"Fruits - Excluding Wine","category_fallback",656
+"ETH",821,,"non_food_crop",705
+"ETH",234,"Nuts and products","nut_group_map",679
+"ETH",339,"Oilcrops, Other","exact_item_map",644
+"ETH",723,"Spices","spice_group_map",670
+"ETH",463,"Vegetables","category_fallback",638
+"ETH",687,"Pepper","exact_item_map",687
+"ETH",574,"Fruits - Excluding Wine","category_fallback",697
+"ETH",270,"Rape and Mustardseed","exact_item_map",661
+"ETH",280,"Oilcrops, Other","category_fallback",662
+"ETH",289,"Sesame seed","exact_item_map",648
+"ETH",789,,"non_food_crop",699
+"ETH",83,"Sorghum and products","exact_item_map",694
+"ETH",267,"Oilcrops, Other","exact_item_map",695
+"ETH",495,"Fruits - Excluding Wine","category_fallback",706
+"ETH",826,,"non_food_crop",676
+"ETH",137,"Yams","exact_item_map",647
+"GAB",125,"Cassava and products","exact_item_map",712
+"GAB",401,"Vegetables","category_fallback",727
+"GAB",661,"Cocoa Beans and products","exact_item_map",717
+"GAB",656,"Coffee and products","exact_item_map",731
+"GAB",397,"Vegetables","category_fallback",724
+"GAB",242,"Groundnuts","exact_item_map",725
+"GAB",56,"Maize and products","exact_item_map",721
+"GAB",254,,"processing_conversion_missing",716
+"GAB",430,"Vegetables","category_fallback",730
+"GAB",619,"Fruits - Excluding Wine","category_fallback",732
+"GAB",236,"Soyabeans","exact_item_map",711
+"GAB",122,"Sweet potatoes","exact_item_map",710
+"GAB",136,"Roots, Other","exact_item_map",713
+"GAB",137,"Yams","exact_item_map",715
+"GHA",572,"Fruits - Excluding Wine","category_fallback",789
+"GHA",217,"Nuts and products","nut_group_map",764
+"GHA",195,"Pulses","pulse_group_map",756
+"GHA",149,"Roots, Other","exact_item_map",779
+"GHA",720,"Spices","spice_group_map",787
+"GHA",242,"Groundnuts","exact_item_map",791
+"GHA",263,"Oilcrops, Other","exact_item_map",772
+"GHA",224,"Miscellaneous","category_fallback",781
+"GHA",497,"Fruits - Excluding Wine","category_fallback",777
+"GHA",56,"Maize and products","exact_item_map",765
+"GHA",79,"Millet and products","exact_item_map",762
+"GHA",254,,"processing_conversion_missing",794
+"GHA",414,"Vegetables","fresh_legume_as_vegetable",757
+"GHA",619,"Fruits - Excluding Wine","category_fallback",763
+"GHA",234,"Nuts and products","nut_group_map",771
+"GHA",339,"Oilcrops, Other","exact_item_map",786
+"GHA",211,"Pulses","pulse_group_map",751
+"GHA",600,"Fruits - Excluding Wine","category_fallback",775
+"GHA",687,"Pepper","exact_item_map",792
+"GHA",83,"Sorghum and products","exact_item_map",761
+"GHA",236,"Soyabeans","exact_item_map",759
+"GHA",122,"Sweet potatoes","exact_item_map",766
+"GHA",136,"Roots, Other","exact_item_map",753
+"GHA",826,,"non_food_crop",755
+"GHA",137,"Yams","exact_item_map",748
+"LBR",125,"Cassava and products","exact_item_map",890
+"LBR",661,"Cocoa Beans and products","exact_item_map",902
+"LBR",249,"Coconuts - Incl Copra","exact_item_map",893
+"LBR",656,"Coffee and products","exact_item_map",899
+"LBR",242,"Groundnuts","exact_item_map",891
+"LBR",254,,"processing_conversion_missing",895
+"LBR",490,"Fruits - Excluding Wine","category_fallback",905
+"LBR",234,"Nuts and products","nut_group_map",909
+"LBR",211,"Pulses","pulse_group_map",906
+"LBR",603,"Fruits - Excluding Wine","category_fallback",900
+"LBR",574,"Fruits - Excluding Wine","category_fallback",903
+"LBR",489,"Fruits - Excluding Wine","category_fallback",898
+"LBR",27,"Rice and products","exact_item_map",897
+"LBR",236,"Soyabeans","exact_item_map",911
+"LBR",122,"Sweet potatoes","exact_item_map",910
+"LBR",136,"Roots, Other","exact_item_map",892
+"LBR",137,"Yams","exact_item_map",894
+"LBY",221,"Nuts and products","nut_group_map",920
+"LBY",711,"Spices","spice_group_map",914
+"LBY",515,"Fruits - Excluding Wine","category_fallback",949
+"LBY",526,"Fruits - Excluding Wine","category_fallback",931
+"LBY",44,"Barley and products","exact_item_map",947
+"LBY",176,"Pulses","pulse_group_map",926
+"LBY",420,"Vegetables","fresh_legume_as_vegetable",915
+"LBY",358,"Vegetables","category_fallback",934
+"LBY",568,"Vegetables","category_fallback",912
+"LBY",426,"Vegetables","category_fallback",951
+"LBY",393,"Vegetables","category_fallback",918
+"LBY",191,"Pulses","pulse_group_map",929
+"LBY",401,"Vegetables","category_fallback",922
+"LBY",397,"Vegetables","category_fallback",921
+"LBY",577,"Fruits - Excluding Wine","category_fallback",939
+"LBY",399,"Vegetables","category_fallback",944
+"LBY",569,"Fruits - Excluding Wine","category_fallback",917
+"LBY",560,"Fruits - Excluding Wine","category_fallback",930
+"LBY",406,"Vegetables","category_fallback",933
+"LBY",242,"Groundnuts","exact_item_map",940
+"LBY",497,"Fruits - Excluding Wine","category_fallback",925
+"LBY",56,"Maize and products","exact_item_map",945
+"LBY",79,"Millet and products","exact_item_map",936
+"LBY",260,"Olives (including preserved)","exact_item_map",937
+"LBY",403,"Vegetables","category_fallback",953
+"LBY",402,"Vegetables","category_fallback",938
+"LBY",619,"Fruits - Excluding Wine","category_fallback",941
+"LBY",463,"Vegetables","category_fallback",935
+"LBY",534,"Fruits - Excluding Wine","category_fallback",952
+"LBY",521,"Fruits - Excluding Wine","category_fallback",924
+"LBY",187,"Pulses","pulse_group_map",928
+"LBY",417,"Vegetables","fresh_legume_as_vegetable",913
+"LBY",536,"Fruits - Excluding Wine","category_fallback",916
+"LBY",116,"Potatoes and products","exact_item_map",919
+"LBY",394,"Vegetables","category_fallback",948
+"LBY",495,"Fruits - Excluding Wine","category_fallback",942
+"LBY",388,"Vegetables","category_fallback",946
+"LBY",826,,"non_food_crop",943
+"LBY",567,"Vegetables","category_fallback",950
+"LBY",15,"Wheat and products","exact_item_map",923
+"MDG",711,"Spices","spice_group_map",960
+"MDG",515,"Fruits - Excluding Wine","category_fallback",991
+"MDG",486,"Fruits - Excluding Wine","category_fallback",996
+"MDG",176,"Pulses","pulse_group_map",995
+"MDG",426,"Vegetables","category_fallback",974
+"MDG",217,"Nuts and products","nut_group_map",1022
+"MDG",591,"Fruits - Excluding Wine","category_fallback",985
+"MDG",125,"Cassava and products","exact_item_map",968
+"MDG",265,,"non_food_crop",973
+"MDG",689,"Pimento","exact_item_map",1017
+"MDG",698,"Cloves","exact_item_map",1011
+"MDG",661,"Cocoa Beans and products","exact_item_map",1014
+"MDG",249,"Coconuts - Incl Copra","exact_item_map",1019
+"MDG",656,"Coffee and products","exact_item_map",981
+"MDG",195,"Pulses","pulse_group_map",997
+"MDG",397,"Vegetables","category_fallback",979
+"MDG",399,"Vegetables","category_fallback",1012
+"MDG",560,"Fruits - Excluding Wine","category_fallback",976
+"MDG",242,"Groundnuts","exact_item_map",966
+"MDG",782,,"non_food_crop",1023
+"MDG",497,"Fruits - Excluding Wine","category_fallback",955
+"MDG",201,"Pulses","pulse_group_map",998
+"MDG",372,"Vegetables","category_fallback",954
+"MDG",571,"Fruits - Excluding Wine","category_fallback",990
+"MDG",254,,"processing_conversion_missing",970
+"MDG",402,"Vegetables","category_fallback",964
+"MDG",490,"Fruits - Excluding Wine","category_fallback",1010
+"MDG",821,,"non_food_crop",967
+"MDG",619,"Fruits - Excluding Wine","category_fallback",1007
+"MDG",339,"Oilcrops, Other","exact_item_map",984
+"MDG",211,"Pulses","pulse_group_map",1006
+"MDG",603,"Fruits - Excluding Wine","category_fallback",963
+"MDG",534,"Fruits - Excluding Wine","category_fallback",969
+"MDG",187,"Pulses","pulse_group_map",1016
+"MDG",417,"Vegetables","fresh_legume_as_vegetable",1013
+"MDG",687,"Pepper","exact_item_map",1015
+"MDG",574,"Fruits - Excluding Wine","category_fallback",1008
+"MDG",223,"Nuts and products","nut_group_map",958
+"MDG",536,"Fruits - Excluding Wine","category_fallback",1000
+"MDG",116,"Potatoes and products","exact_item_map",1024
+"MDG",27,"Rice and products","exact_item_map",1009
+"MDG",328,,"non_food_crop",972
+"MDG",789,,"non_food_crop",1005
+"MDG",83,"Sorghum and products","exact_item_map",992
+"MDG",236,"Soyabeans","exact_item_map",999
+"MDG",122,"Sweet potatoes","exact_item_map",1018
+"MDG",136,"Roots, Other","exact_item_map",965
+"MDG",667,"Tea (including mate)","exact_item_map",957
+"MDG",275,,"non_food_crop",989
+"MDG",826,,"non_food_crop",986
+"MDG",692,"Spices","spice_group_map",1003
+"MDG",15,"Wheat and products","exact_item_map",956
+"MLI",203,"Pulses","pulse_group_map",1144
+"MLI",176,"Pulses","pulse_group_map",1098
+"MLI",217,"Nuts and products","nut_group_map",1110
+"MLI",591,"Fruits - Excluding Wine","category_fallback",1103
+"MLI",125,"Cassava and products","exact_item_map",1121
+"MLI",108,"Cereals, other","exact_item_map",1115
+"MLI",689,"Pimento","exact_item_map",1125
+"MLI",401,"Vegetables","category_fallback",1139
+"MLI",195,"Pulses","pulse_group_map",1135
+"MLI",94,"Cereals, other","exact_item_map",1141
+"MLI",720,"Spices","spice_group_map",1097
+"MLI",242,"Groundnuts","exact_item_map",1104
+"MLI",782,,"non_food_crop",1096
+"MLI",56,"Maize and products","exact_item_map",1120
+"MLI",79,"Millet and products","exact_item_map",1129
+"MLI",414,"Vegetables","fresh_legume_as_vegetable",1146
+"MLI",619,"Fruits - Excluding Wine","category_fallback",1101
+"MLI",234,"Nuts and products","nut_group_map",1107
+"MLI",211,"Pulses","pulse_group_map",1100
+"MLI",417,"Vegetables","fresh_legume_as_vegetable",1136
+"MLI",116,"Potatoes and products","exact_item_map",1118
+"MLI",328,,"non_food_crop",1095
+"MLI",83,"Sorghum and products","exact_item_map",1111
+"MLI",236,"Soyabeans","exact_item_map",1108
+"MLI",122,"Sweet potatoes","exact_item_map",1093
+"MLI",667,"Tea (including mate)","exact_item_map",1109
+"MLI",826,,"non_food_crop",1140
+"MLI",137,"Yams","exact_item_map",1112
+"MRT",44,"Barley and products","exact_item_map",1152
+"MRT",176,"Pulses","pulse_group_map",1162
+"MRT",195,"Pulses","pulse_group_map",1148
+"MRT",577,"Fruits - Excluding Wine","category_fallback",1149
+"MRT",242,"Groundnuts","exact_item_map",1161
+"MRT",56,"Maize and products","exact_item_map",1155
+"MRT",299,"Vegetables","category_fallback",1153
+"MRT",79,"Millet and products","exact_item_map",1156
+"MRT",619,"Fruits - Excluding Wine","category_fallback",1163
+"MRT",211,"Pulses","pulse_group_map",1150
+"MRT",187,"Pulses","pulse_group_map",1166
+"MRT",83,"Sorghum and products","exact_item_map",1154
+"MRT",122,"Sweet potatoes","exact_item_map",1159
+"MRT",567,"Vegetables","category_fallback",1151
+"MRT",15,"Wheat and products","exact_item_map",1165
+"MRT",137,"Yams","exact_item_map",1164
+"MUS",125,"Cassava and products","exact_item_map",1187
+"MUS",406,"Vegetables","category_fallback",1186
+"MUS",242,"Groundnuts","exact_item_map",1195
+"MUS",512,"Fruits - Excluding Wine","category_fallback",1171
+"MUS",821,,"non_food_crop",1197
+"MUS",116,"Potatoes and products","exact_item_map",1176
+"MUS",122,"Sweet potatoes","exact_item_map",1184
+"MUS",136,"Roots, Other","exact_item_map",1169
+"MAR",366,"Vegetables","category_fallback",1215
+"MAR",420,"Vegetables","fresh_legume_as_vegetable",1222
+"MAR",358,"Vegetables","category_fallback",1237
+"MAR",568,"Vegetables","category_fallback",1286
+"MAR",426,"Vegetables","category_fallback",1214
+"MAR",689,"Pimento","exact_item_map",1208
+"MAR",397,"Vegetables","category_fallback",1264
+"MAR",399,"Vegetables","category_fallback",1200
+"MAR",372,"Vegetables","category_fallback",1289
+"MAR",461,"Miscellaneous","exact_item_map",1230
+"MAR",402,"Vegetables","category_fallback",1203
+"MAR",414,"Vegetables","fresh_legume_as_vegetable",1223
+"MAR",234,"Nuts and products","nut_group_map",1232
+"MAR",211,"Pulses","pulse_group_map",1278
+"MAR",463,"Vegetables","category_fallback",1239
+"MAR",748,"Spices, Other","exact_item_map",1225
+"MAR",116,"Potatoes and products","exact_item_map",1279
+"MAR",423,"Vegetables","fresh_legume_as_vegetable",1253
+"MAR",388,"Vegetables","category_fallback",1229
+"MAR",826,,"non_food_crop",1276
+"MAR",205,"Pulses","pulse_group_map",1221
+"MAR",567,"Vegetables","category_fallback",1284
+"MOZ",176,"Pulses","pulse_group_map",1322
+"MOZ",217,"Nuts and products","nut_group_map",1330
+"MOZ",125,"Cassava and products","exact_item_map",1324
+"MOZ",265,,"non_food_crop",1311
+"MOZ",656,"Coffee and products","exact_item_map",1298
+"MOZ",195,"Pulses","pulse_group_map",1304
+"MOZ",242,"Groundnuts","exact_item_map",1319
+"MOZ",782,,"non_food_crop",1301
+"MOZ",497,"Fruits - Excluding Wine","category_fallback",1302
+"MOZ",56,"Maize and products","exact_item_map",1314
+"MOZ",79,"Millet and products","exact_item_map",1327
+"MOZ",507,"Fruits - Excluding Wine","category_fallback",1297
+"MOZ",116,"Potatoes and products","exact_item_map",1300
+"MOZ",394,"Vegetables","category_fallback",1318
+"MOZ",27,"Rice and products","exact_item_map",1328
+"MOZ",328,,"non_food_crop",1312
+"MOZ",289,"Sesame seed","exact_item_map",1323
+"MOZ",789,,"non_food_crop",1310
+"MOZ",83,"Sorghum and products","exact_item_map",1306
+"MOZ",267,"Oilcrops, Other","exact_item_map",1331
+"MOZ",122,"Sweet potatoes","exact_item_map",1296
+"MOZ",667,"Tea (including mate)","exact_item_map",1309
+"MOZ",826,,"non_food_crop",1294
+"MOZ",15,"Wheat and products","exact_item_map",1307
+"NER",203,"Pulses","pulse_group_map",1366
+"NER",176,"Pulses","pulse_group_map",1370
+"NER",420,"Vegetables","fresh_legume_as_vegetable",1376
+"NER",125,"Cassava and products","exact_item_map",1367
+"NER",191,"Pulses","pulse_group_map",1360
+"NER",195,"Pulses","pulse_group_map",1391
+"NER",577,"Fruits - Excluding Wine","category_fallback",1380
+"NER",94,"Cereals, other","exact_item_map",1377
+"NER",242,"Groundnuts","exact_item_map",1357
+"NER",56,"Maize and products","exact_item_map",1388
+"NER",571,"Fruits - Excluding Wine","category_fallback",1375
+"NER",79,"Millet and products","exact_item_map",1374
+"NER",430,"Vegetables","category_fallback",1358
+"NER",414,"Vegetables","fresh_legume_as_vegetable",1390
+"NER",619,"Fruits - Excluding Wine","category_fallback",1381
+"NER",211,"Pulses","pulse_group_map",1397
+"NER",723,"Spices","spice_group_map",1392
+"NER",187,"Pulses","pulse_group_map",1396
+"NER",417,"Vegetables","fresh_legume_as_vegetable",1365
+"NER",687,"Pepper","exact_item_map",1362
+"NER",116,"Potatoes and products","exact_item_map",1378
+"NER",328,,"non_food_crop",1363
+"NER",289,"Sesame seed","exact_item_map",1368
+"NER",83,"Sorghum and products","exact_item_map",1379
+"NER",122,"Sweet potatoes","exact_item_map",1364
+"NER",826,,"non_food_crop",1386
+"NER",15,"Wheat and products","exact_item_map",1384
+"NGA",486,"Fruits - Excluding Wine","category_fallback",1429
+"NGA",426,"Vegetables","category_fallback",1417
+"NGA",217,"Nuts and products","nut_group_map",1412
+"NGA",125,"Cassava and products","exact_item_map",1423
+"NGA",689,"Pimento","exact_item_map",1430
+"NGA",661,"Cocoa Beans and products","exact_item_map",1434
+"NGA",249,"Coconuts - Incl Copra","exact_item_map",1433
+"NGA",656,"Coffee and products","exact_item_map",1405
+"NGA",195,"Pulses","pulse_group_map",1447
+"NGA",720,"Spices","spice_group_map",1413
+"NGA",446,"Vegetables","category_fallback",1411
+"NGA",406,"Vegetables","category_fallback",1408
+"NGA",242,"Groundnuts","exact_item_map",1425
+"NGA",263,"Oilcrops, Other","exact_item_map",1422
+"NGA",782,,"non_food_crop",1414
+"NGA",224,"Miscellaneous","category_fallback",1442
+"NGA",56,"Maize and products","exact_item_map",1435
+"NGA",571,"Fruits - Excluding Wine","category_fallback",1432
+"NGA",299,"Vegetables","category_fallback",1431
+"NGA",79,"Millet and products","exact_item_map",1406
+"NGA",254,,"processing_conversion_missing",1409
+"NGA",430,"Vegetables","category_fallback",1449
+"NGA",403,"Vegetables","category_fallback",1438
+"NGA",402,"Vegetables","category_fallback",1424
+"NGA",512,"Fruits - Excluding Wine","category_fallback",1421
+"NGA",234,"Nuts and products","nut_group_map",1444
+"NGA",339,"Oilcrops, Other","exact_item_map",1410
+"NGA",211,"Pulses","pulse_group_map",1448
+"NGA",723,"Spices","spice_group_map",1436
+"NGA",463,"Vegetables","category_fallback",1403
+"NGA",600,"Fruits - Excluding Wine","category_fallback",1443
+"NGA",574,"Fruits - Excluding Wine","category_fallback",1441
+"NGA",116,"Potatoes and products","exact_item_map",1428
+"NGA",27,"Rice and products","exact_item_map",1418
+"NGA",83,"Sorghum and products","exact_item_map",1404
+"NGA",236,"Soyabeans","exact_item_map",1419
+"NGA",156,"Sugar cane","exact_item_map",1426
+"NGA",122,"Sweet potatoes","exact_item_map",1445
+"NGA",136,"Roots, Other","exact_item_map",1415
+"NGA",388,"Vegetables","category_fallback",1420
+"NGA",826,,"non_food_crop",1440
+"NGA",15,"Wheat and products","exact_item_map",1439
+"NGA",137,"Yams","exact_item_map",1416
+"STP",486,"Fruits - Excluding Wine","category_fallback",1452
+"STP",358,"Vegetables","category_fallback",1464
+"STP",426,"Vegetables","category_fallback",1466
+"STP",125,"Cassava and products","exact_item_map",1453
+"STP",401,"Vegetables","category_fallback",1468
+"STP",661,"Cocoa Beans and products","exact_item_map",1469
+"STP",249,"Coconuts - Incl Copra","exact_item_map",1456
+"STP",656,"Coffee and products","exact_item_map",1459
+"STP",149,"Roots, Other","exact_item_map",1457
+"STP",372,"Vegetables","category_fallback",1450
+"STP",56,"Maize and products","exact_item_map",1463
+"STP",254,,"processing_conversion_missing",1458
+"STP",403,"Vegetables","category_fallback",1460
+"STP",414,"Vegetables","fresh_legume_as_vegetable",1461
+"STP",619,"Fruits - Excluding Wine","category_fallback",1465
+"STP",463,"Vegetables","category_fallback",1451
+"STP",489,"Fruits - Excluding Wine","category_fallback",1467
+"STP",136,"Roots, Other","exact_item_map",1454
+"STP",137,"Yams","exact_item_map",1455
+"SEN",217,"Nuts and products","nut_group_map",1504
+"SEN",125,"Cassava and products","exact_item_map",1503
+"SEN",249,"Coconuts - Incl Copra","exact_item_map",1498
+"SEN",195,"Pulses","pulse_group_map",1492
+"SEN",94,"Cereals, other","exact_item_map",1497
+"SEN",242,"Groundnuts","exact_item_map",1473
+"SEN",571,"Fruits - Excluding Wine","category_fallback",1486
+"SEN",299,"Vegetables","category_fallback",1479
+"SEN",79,"Millet and products","exact_item_map",1474
+"SEN",254,,"processing_conversion_missing",1476
+"SEN",490,"Fruits - Excluding Wine","category_fallback",1472
+"SEN",414,"Vegetables","fresh_legume_as_vegetable",1488
+"SEN",619,"Fruits - Excluding Wine","category_fallback",1496
+"SEN",234,"Nuts and products","nut_group_map",1495
+"SEN",211,"Pulses","pulse_group_map",1500
+"SEN",603,"Fruits - Excluding Wine","category_fallback",1485
+"SEN",463,"Vegetables","category_fallback",1499
+"SEN",116,"Potatoes and products","exact_item_map",1482
+"SEN",27,"Rice and products","exact_item_map",1481
+"SEN",328,,"non_food_crop",1471
+"SEN",289,"Sesame seed","exact_item_map",1502
+"SEN",83,"Sorghum and products","exact_item_map",1480
+"SEN",122,"Sweet potatoes","exact_item_map",1493
+"SEN",137,"Yams","exact_item_map",1491
+"SYC",572,"Fruits - Excluding Wine","category_fallback",1514
+"SYC",486,"Fruits - Excluding Wine","category_fallback",1508
+"SYC",125,"Cassava and products","exact_item_map",1517
+"SYC",497,"Fruits - Excluding Wine","category_fallback",1515
+"SYC",571,"Fruits - Excluding Wine","category_fallback",1507
+"SYC",490,"Fruits - Excluding Wine","category_fallback",1516
+"SYC",619,"Fruits - Excluding Wine","category_fallback",1513
+"SYC",603,"Fruits - Excluding Wine","category_fallback",1512
+"SYC",574,"Fruits - Excluding Wine","category_fallback",1509
+"ZAF",367,"Vegetables","category_fallback",1540
+"ZAF",572,"Fruits - Excluding Wine","category_fallback",1563
+"ZAF",44,"Barley and products","exact_item_map",1576
+"ZAF",176,"Pulses","pulse_group_map",1530
+"ZAF",89,"Cereals, other","category_fallback",1559
+"ZAF",265,,"non_food_crop",1544
+"ZAF",108,"Cereals, other","exact_item_map",1554
+"ZAF",531,"Fruits - Excluding Wine","category_fallback",1569
+"ZAF",689,"Pimento","exact_item_map",1566
+"ZAF",195,"Pulses","pulse_group_map",1547
+"ZAF",569,"Fruits - Excluding Wine","category_fallback",1523
+"ZAF",242,"Groundnuts","exact_item_map",1570
+"ZAF",677,"Miscellaneous","category_fallback",1538
+"ZAF",782,,"non_food_crop",1558
+"ZAF",210,"Pulses","pulse_group_map",1587
+"ZAF",79,"Millet and products","exact_item_map",1531
+"ZAF",75,"Oats","exact_item_map",1556
+"ZAF",821,,"non_food_crop",1532
+"ZAF",187,"Pulses","pulse_group_map",1567
+"ZAF",270,"Rape and Mustardseed","exact_item_map",1536
+"ZAF",71,"Rye and products","exact_item_map",1529
+"ZAF",789,,"non_food_crop",1564
+"ZAF",83,"Sorghum and products","exact_item_map",1577
+"ZAF",267,"Oilcrops, Other","exact_item_map",1571
+"ZAF",122,"Sweet potatoes","exact_item_map",1555
+"TZA",711,"Spices","spice_group_map",1600
+"TZA",44,"Barley and products","exact_item_map",1632
+"TZA",89,"Cereals, other","category_fallback",1614
+"TZA",426,"Vegetables","category_fallback",1650
+"TZA",217,"Nuts and products","nut_group_map",1609
+"TZA",125,"Cassava and products","exact_item_map",1615
+"TZA",108,"Cereals, other","exact_item_map",1608
+"TZA",689,"Pimento","exact_item_map",1603
+"TZA",698,"Cloves","exact_item_map",1637
+"TZA",661,"Cocoa Beans and products","exact_item_map",1628
+"TZA",656,"Coffee and products","exact_item_map",1601
+"TZA",195,"Pulses","pulse_group_map",1651
+"TZA",149,"Roots, Other","exact_item_map",1619
+"TZA",406,"Vegetables","category_fallback",1605
+"TZA",242,"Groundnuts","exact_item_map",1634
+"TZA",497,"Fruits - Excluding Wine","category_fallback",1606
+"TZA",56,"Maize and products","exact_item_map",1597
+"TZA",79,"Millet and products","exact_item_map",1647
+"TZA",702,"Spices","spice_group_map",1635
+"TZA",512,"Fruits - Excluding Wine","category_fallback",1641
+"TZA",339,"Oilcrops, Other","exact_item_map",1624
+"TZA",211,"Pulses","pulse_group_map",1625
+"TZA",603,"Fruits - Excluding Wine","category_fallback",1594
+"TZA",187,"Pulses","pulse_group_map",1649
+"TZA",687,"Pepper","exact_item_map",1602
+"TZA",197,"Pulses","pulse_group_map",1659
+"TZA",489,"Fruits - Excluding Wine","category_fallback",1629
+"TZA",116,"Potatoes and products","exact_item_map",1610
+"TZA",754,,"non_food_crop",1654
+"TZA",280,"Oilcrops, Other","category_fallback",1648
+"TZA",328,,"non_food_crop",1623
+"TZA",289,"Sesame seed","exact_item_map",1638
+"TZA",789,,"non_food_crop",1598
+"TZA",83,"Sorghum and products","exact_item_map",1631
+"TZA",236,"Soyabeans","exact_item_map",1617
+"TZA",267,"Oilcrops, Other","exact_item_map",1643
+"TZA",122,"Sweet potatoes","exact_item_map",1612
+"TZA",826,,"non_food_crop",1626
+"TZA",15,"Wheat and products","exact_item_map",1622
+"TZA",137,"Yams","exact_item_map",1618
+"TUN",221,"Nuts and products","nut_group_map",1738
+"TUN",711,"Spices","spice_group_map",1745
+"TUN",366,"Vegetables","category_fallback",1708
+"TUN",176,"Pulses","pulse_group_map",1724
+"TUN",181,"Pulses","pulse_group_map",1729
+"TUN",420,"Vegetables","fresh_legume_as_vegetable",1759
+"TUN",358,"Vegetables","category_fallback",1714
+"TUN",568,"Vegetables","category_fallback",1723
+"TUN",426,"Vegetables","category_fallback",1728
+"TUN",393,"Vegetables","category_fallback",1735
+"TUN",108,"Cereals, other","exact_item_map",1709
+"TUN",191,"Pulses","pulse_group_map",1705
+"TUN",401,"Vegetables","category_fallback",1718
+"TUN",399,"Vegetables","category_fallback",1698
+"TUN",406,"Vegetables","category_fallback",1743
+"TUN",225,"Nuts and products","nut_group_map",1747
+"TUN",201,"Pulses","pulse_group_map",1706
+"TUN",372,"Vegetables","category_fallback",1742
+"TUN",461,"Miscellaneous","exact_item_map",1696
+"TUN",75,"Oats","exact_item_map",1741
+"TUN",402,"Vegetables","category_fallback",1765
+"TUN",414,"Vegetables","fresh_legume_as_vegetable",1753
+"TUN",234,"Nuts and products","nut_group_map",1766
+"TUN",211,"Pulses","pulse_group_map",1702
+"TUN",723,"Spices","spice_group_map",1760
+"TUN",463,"Vegetables","category_fallback",1725
+"TUN",187,"Pulses","pulse_group_map",1761
+"TUN",417,"Vegetables","fresh_legume_as_vegetable",1710
+"TUN",223,"Nuts and products","nut_group_map",1715
+"TUN",394,"Vegetables","category_fallback",1695
+"TUN",754,,"non_food_crop",1763
+"TUN",83,"Sorghum and products","exact_item_map",1720
+"TUN",373,"Vegetables","category_fallback",1749
+"TUN",97,"Cereals, other","exact_item_map",1750
+"TUN",826,,"non_food_crop",1711
+"TUN",205,"Pulses","pulse_group_map",1754
+"UGA",176,"Pulses","pulse_group_map",1779
+"UGA",125,"Cassava and products","exact_item_map",1797
+"UGA",265,,"non_food_crop",1801
+"UGA",191,"Pulses","pulse_group_map",1781
+"UGA",689,"Pimento","exact_item_map",1773
+"UGA",661,"Cocoa Beans and products","exact_item_map",1788
+"UGA",656,"Coffee and products","exact_item_map",1776
+"UGA",195,"Pulses","pulse_group_map",1802
+"UGA",720,"Spices","spice_group_map",1775
+"UGA",242,"Groundnuts","exact_item_map",1791
+"UGA",56,"Maize and products","exact_item_map",1798
+"UGA",79,"Millet and products","exact_item_map",1785
+"UGA",403,"Vegetables","category_fallback",1799
+"UGA",339,"Oilcrops, Other","exact_item_map",1803
+"UGA",187,"Pulses","pulse_group_map",1780
+"UGA",687,"Pepper","exact_item_map",1777
+"UGA",197,"Pulses","pulse_group_map",1783
+"UGA",489,"Fruits - Excluding Wine","category_fallback",1772
+"UGA",116,"Potatoes and products","exact_item_map",1792
+"UGA",27,"Rice and products","exact_item_map",1790
+"UGA",328,,"non_food_crop",1782
+"UGA",289,"Sesame seed","exact_item_map",1786
+"UGA",83,"Sorghum and products","exact_item_map",1796
+"UGA",236,"Soyabeans","exact_item_map",1789
+"UGA",267,"Oilcrops, Other","exact_item_map",1769
+"UGA",122,"Sweet potatoes","exact_item_map",1794
+"UGA",667,"Tea (including mate)","exact_item_map",1784
+"UGA",826,,"non_food_crop",1793
+"UGA",692,"Spices","spice_group_map",1770
+"UGA",15,"Wheat and products","exact_item_map",1800

@@ -1,0 +1,57 @@
+"iso_alpha3","Area","Element","Y2019","Y2020","Y2021","Y2022","Y2023"
+"AGO","Angola","Area harvested",36252,36509,36437,36263,42920
+"AGO","Angola","Yield",1030.3,1039.8,1024.2,1030.6,1040.1
+"BEN","Benin","Area harvested",192412,203572,232951,281095,518961
+"BEN","Benin","Yield",1335.7,1247.5,1250.4,1089.3,1003.8
+"BFA","Burkina Faso","Area harvested",44699,83371,98204,132528,122794
+"BFA","Burkina Faso","Yield",1156.8,1181.6,1086.3,1151,1052.4
+"BDI","Burundi","Area harvested",5463,4845,4963,5090,4966
+"BDI","Burundi","Yield",424,472.6,469.6,454.3,465.4
+"CMR","Cameroon","Area harvested",45909,56140,64397,57922,61990
+"CMR","Cameroon","Yield",1420,1660,1722.5,1694.5,1754.4
+,"Côte d'Ivoire","Area harvested",403,384,391,392,389
+,"Côte d'Ivoire","Yield",1471.9,1451.9,1468.4,1464.2,1461.6
+"COD","Democratic Republic of the Congo","Area harvested",48000,50000,49000,50000,50000
+"COD","Democratic Republic of the Congo","Yield",521.8,513.6,537.5,540.1,553.9
+"EGY","Egypt","Area harvested",12398,12623,20613,37074,20000
+"EGY","Egypt","Yield",2924.7,2885.2,3036.2,3147.3,3000
+"ETH","Ethiopia","Area harvested",54543,83797,75939,92000,90000
+"ETH","Ethiopia","Yield",2303.2,2490.3,2443,2500,2444.4
+,"Ethiopia PDR","Area harvested",,,,,
+,"Ethiopia PDR","Yield",,,,,
+"GAB","Gabon","Area harvested",4735,4630,4663,4676,4656
+"GAB","Gabon","Yield",859.5,861.2,860.6,860.4,860.8
+"GHA","Ghana","Area harvested",112000,116000,126000,135000,140000
+"GHA","Ghana","Yield",1723.2,1801.7,1730.2,1888.9,1857.1
+"KEN","Kenya","Area harvested",2398,2398,4316,5961,11313
+"KEN","Kenya","Yield",999.4,999.4,1105.8,1375.6,892.8
+"LBR","Liberia","Area harvested",7925,7883,7912,7942,7973
+"LBR","Liberia","Yield",425.9,426.9,427.8,424.9,423.3
+"MDG","Madagascar","Area harvested",80,79,78,78,78
+"MDG","Madagascar","Yield",595.6,598.4,602,602.7,603.3
+"MWI","Malawi","Area harvested",190000,210000,216652,245634,255000
+"MWI","Malawi","Yield",947.4,1000,1220.8,1233.9,1372.5
+"MLI","Mali","Area harvested",16964,22396,22282,34146,39390
+"MLI","Mali","Yield",615.4,655.7,713.8,587.8,602.3
+"MAR","Morocco","Area harvested",1000,1000,1000,1000,1000
+"MAR","Morocco","Yield",1000,1000,1000,1000,1000
+"MOZ","Mozambique","Area harvested",39000,45000,70000,40000,80000
+"MOZ","Mozambique","Yield",1410.3,1666.7,1642.9,1250,1625
+"NGA","Nigeria","Area harvested",1148050,1207740,1105950,1150000,1200000
+"NGA","Nigeria","Yield",913.3,1045.2,1054.3,1147.8,1125
+,"Rwanda","Area harvested",46695,48488,53808,65259,70691
+,"Rwanda","Yield",525.2,489.9,499.1,521.9,419
+"SEN","Senegal","Area harvested",,,,,
+"SEN","Senegal","Yield",,,,,
+"ZAF","South Africa","Area harvested",730500,705000,827100,925300,1148300
+"ZAF","South Africa","Yield",1602.1,1766.7,2293.6,2410,2412.3
+"TGO","Togo","Area harvested",154494,181501,203389,231720,273257
+"TGO","Togo","Yield",796.5,851.5,1020.7,1020.4,1000.1
+"UGA","Uganda","Area harvested",215000,225000,173000,215000,210000
+"UGA","Uganda","Yield",590.7,613.3,797.7,800,714.3
+"TZA","United Republic of Tanzania","Area harvested",19133,37980,65137,40854,33247
+"TZA","United Republic of Tanzania","Yield",1199.7,1184.8,1151.4,1166.4,1182.8
+"ZMB","Zambia","Area harvested",196287,211253,311254,374713,603903
+"ZMB","Zambia","Yield",1433.6,1405.3,1320.8,1268.6,1258.6
+"ZWE","Zimbabwe","Area harvested",33136,32874,34648,59756,37658
+"ZWE","Zimbabwe","Yield",695.4,1814.7,1570.2,1188.2,1840

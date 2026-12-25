@@ -1,0 +1,339 @@
+"iso_alpha3","Item","Y2023","kg_ha"
+"DZA","Beans, dry",2629,154
+"DZA","Broad beans and horse beans, dry",37539,20
+"DZA","Broad beans and horse beans, green",34909,20
+"DZA","Chick peas, dry",34067,34
+"DZA","Groundnuts, excluding shelled",5754,79
+"DZA","Lentils, dry",16612,54
+"DZA","Locust beans (carobs)",693,20
+"DZA","Other beans, green",13135,20
+"DZA","Peas, dry",10258,63
+"DZA","Peas, green",39074,63
+"DZA","Rice",172,33
+"DZA","Vetches",153,100
+"DZA","Pulses, Total",101391,24
+"AGO","Beans, dry",737922,154
+"AGO","Groundnuts, excluding shelled",361101,79
+"AGO","Rice",33983,33
+"AGO","Soya beans",42920,143
+"AGO","Sugar cane",25688,25
+"AGO","Pulses, Total",737922,24
+"BEN","Beans, dry",171865,154
+"BEN","Groundnuts, excluding shelled",242694,79
+"BEN","Rice",132046,33
+"BEN","Soya beans",518961,143
+"BEN","Sugar cane",2388,25
+"BEN","Pulses, Total",212797,24
+"BWA","Groundnuts, excluding shelled",1621,79
+"BWA","Pulses, Total",21792,24
+"BFA","Bambara beans, dry",56258,27
+"BFA","Cow peas, dry",1512649,22
+"BFA","Groundnuts, excluding shelled",754457,79
+"BFA","Other beans, green",695,20
+"BFA","Rice",212294,33
+"BFA","Soya beans",122794,143
+"BFA","Sugar cane",4973,25
+"BFA","Pulses, Total",1585244,24
+"BDI","Beans, dry",1470473,154
+"BDI","Groundnuts, excluding shelled",16367,79
+"BDI","Peas, dry",1579,63
+"BDI","Pigeon peas, dry",2434,22
+"BDI","Rice",210518,33
+"BDI","Soya beans",4966,143
+"BDI","Sugar cane",4062,25
+"BDI","Pulses, Total",1474486,24
+"CPV","Sugar cane",3114,25
+"CPV","Pulses, Total",31465,24
+"CMR","Bambara beans, dry",50308,27
+"CMR","Beans, dry",303828,154
+"CMR","Broad beans and horse beans, dry",287,20
+"CMR","Cow peas, dry",224457,22
+"CMR","Groundnuts, excluding shelled",540000,79
+"CMR","Other beans, green",755,20
+"CMR","Rice",156555,33
+"CMR","Soya beans",61990,143
+"CMR","Sugar cane",24842,25
+"CMR","Pulses, Total",581603,24
+"CAF","Groundnuts, excluding shelled",198811,79
+"CAF","Rice",38090,33
+"CAF","Sugar cane",20677,25
+"CAF","Pulses, Total",48180,24
+"COM","Groundnuts, excluding shelled",5518,79
+"COM","Pigeon peas, dry",516,22
+"COM","Rice",70,33
+"COM","Pulses, Total",13536,24
+"COG","Beans, dry",5436,154
+"COG","Groundnuts, excluding shelled",49820,79
+"COG","Other beans, green",1087,20
+"COG","Peas, dry",9496,63
+"COG","Rice",1735,33
+"COG","Sugar cane",19738,25
+"COG","Pulses, Total",14931,24
+"CIV","Beans, dry",44927,154
+"CIV","Groundnuts, excluding shelled",165000,79
+"CIV","Other beans, green",1714,20
+"CIV","Rice",684861,33
+"CIV","Soya beans",389,143
+"CIV","Sugar cane",25823,25
+"CIV","Pulses, Total",65221,24
+"COD","Bambara beans, dry",40133,27
+"COD","Beans, dry",505980,154
+"COD","Cow peas, dry",190556,22
+"COD","Groundnuts, excluding shelled",510000,79
+"COD","Other beans, green",1034,20
+"COD","Peas, dry",3673,63
+"COD","Pigeon peas, dry",11618,22
+"COD","Rice",1906250,33
+"COD","Soya beans",50000,143
+"COD","Sugar cane",59034,25
+"COD","Pulses, Total",778983,24
+"DJI","Beans, dry",37541,154
+"DJI","Sugar cane",1,25
+"DJI","Pulses, Total",37541,24
+"EGY","Beans, dry",38291,154
+"EGY","Broad beans and horse beans, dry",23951,20
+"EGY","Broad beans and horse beans, green",17008,20
+"EGY","Chick peas, dry",850,34
+"EGY","Cow peas, dry",1933,22
+"EGY","Groundnuts, excluding shelled",70000,79
+"EGY","Lentils, dry",198,54
+"EGY","Lupins",64,61
+"EGY","Other beans, green",27414,20
+"EGY","Peas, dry",92,63
+"EGY","Peas, green",14162,63
+"EGY","Rice",642501,33
+"EGY","Soya beans",20000,143
+"EGY","Sugar cane",139547,25
+"EGY","Vetches",748,100
+"EGY","Pulses, Total",69497,24
+"SWZ","Beans, dry",1514,154
+"SWZ","Cow peas, dry",1959,22
+"SWZ","Groundnuts, excluding shelled",4944,79
+"SWZ","Rice",321,33
+"SWZ","Sugar cane",58554,25
+"SWZ","Pulses, Total",4749,24
+"ETH","Beans, dry",371488,154
+"ETH","Broad beans and horse beans, dry",516978,20
+"ETH","Broad beans and horse beans, green",1599,20
+"ETH","Chick peas, dry",210408,34
+"ETH","Groundnuts, excluding shelled",90000,79
+"ETH","Lentils, dry",77425,54
+"ETH","Other beans, green",1718,20
+"ETH","Peas, dry",224068,63
+"ETH","Peas, green",537,63
+"ETH","Rice",60000,33
+"ETH","Soya beans",90000,143
+"ETH","Sugar cane",22100,25
+"ETH","Vetches",142331,100
+"ETH","Pulses, Total",1650300,24
+"GAB","Groundnuts, excluding shelled",31549,79
+"GAB","Rice",640,33
+"GAB","Soya beans",4656,143
+"GAB","Sugar cane",4259,25
+"GAB","Pulses, Total",292,24
+"GMB","Cow peas, dry",5451,22
+"GMB","Groundnuts, excluding shelled",55000,79
+"GMB","Rice",65000,33
+"GMB","Pulses, Total",5451,24
+"GHA","Beans, dry",129725,154
+"GHA","Cow peas, dry",183188,22
+"GHA","Groundnuts, excluding shelled",370000,79
+"GHA","Other beans, green",2603,20
+"GHA","Rice",370000,33
+"GHA","Soya beans",140000,143
+"GHA","Sugar cane",6431,25
+"GHA","Pulses, Total",594640,24
+"KEN","Beans, dry",1219960,154
+"KEN","Broad beans and horse beans, green",512,20
+"KEN","Chick peas, dry",4123,34
+"KEN","Cow peas, dry",249384,22
+"KEN","Groundnuts, excluding shelled",20924,79
+"KEN","Lentils, dry",2101,54
+"KEN","Other beans, green",4115,20
+"KEN","Peas, green",25288,63
+"KEN","Pigeon peas, dry",300807,22
+"KEN","Rice",38939,33
+"KEN","Soya beans",11313,143
+"KEN","Sugar cane",80700,25
+"KEN","Pulses, Total",1977773,24
+"LSO","Beans, dry",19827,154
+"LSO","Peas, dry",953,63
+"LSO","Pulses, Total",20780,24
+"LBR","Groundnuts, excluding shelled",8183,79
+"LBR","Rice",240000,33
+"LBR","Soya beans",7973,143
+"LBR","Sugar cane",27383,25
+"LBR","Pulses, Total",5325,24
+"LBY","Beans, dry",361,154
+"LBY","Broad beans and horse beans, dry",122,20
+"LBY","Broad beans and horse beans, green",1536,20
+"LBY","Chick peas, dry",121,34
+"LBY","Groundnuts, excluding shelled",8978,79
+"LBY","Peas, dry",3758,63
+"LBY","Peas, green",1197,63
+"LBY","Pulses, Total",4363,24
+"MDG","Beans, dry",76025,154
+"MDG","Cow peas, dry",29734,22
+"MDG","Groundnuts, excluding shelled",63332,79
+"MDG","Lentils, dry",1263,54
+"MDG","Other beans, green",441,20
+"MDG","Peas, dry",16339,63
+"MDG","Peas, green",1326,63
+"MDG","Rice",2070335,33
+"MDG","Soya beans",78,143
+"MDG","Sugar cane",101996,25
+"MDG","Pulses, Total",134746,24
+"MWI","Beans, dry",365569,154
+"MWI","Broad beans and horse beans, green",151,20
+"MWI","Chick peas, dry",2106,34
+"MWI","Cow peas, dry",104468,22
+"MWI","Groundnuts, excluding shelled",4e+05,79
+"MWI","Lentils, dry",2074,54
+"MWI","Peas, dry",49588,63
+"MWI","Peas, green",1133,63
+"MWI","Pigeon peas, dry",256334,22
+"MWI","Rice",79100,33
+"MWI","Soya beans",255000,143
+"MWI","Sugar cane",29475,25
+"MWI","Pulses, Total",803857,24
+"MLI","Bambara beans, dry",39789,27
+"MLI","Beans, dry",16333,154
+"MLI","Cow peas, dry",485356,22
+"MLI","Groundnuts, excluding shelled",494789,79
+"MLI","Other beans, green",768,20
+"MLI","Peas, green",1311,63
+"MLI","Rice",906982,33
+"MLI","Soya beans",39390,143
+"MLI","Sugar cane",10130,25
+"MLI","Pulses, Total",541862,24
+"MRT","Beans, dry",11454,154
+"MRT","Cow peas, dry",22496,22
+"MRT","Groundnuts, excluding shelled",1031,79
+"MRT","Peas, dry",30695,63
+"MRT","Rice",86000,33
+"MRT","Pulses, Total",97546,24
+"MUS","Groundnuts, excluding shelled",151,79
+"MUS","Other beans, green",317,20
+"MUS","Sugar cane",35863,25
+"MAR","Broad beans and horse beans, dry",88538,20
+"MAR","Broad beans and horse beans, green",8348,20
+"MAR","Chick peas, dry",45096,34
+"MAR","Groundnuts, excluding shelled",8250,79
+"MAR","Lentils, dry",28680,54
+"MAR","Locust beans (carobs)",10432,20
+"MAR","Lupins",86713,61
+"MAR","Other beans, green",9034,20
+"MAR","Peas, dry",32144,63
+"MAR","Peas, green",14386,63
+"MAR","Rice",7027,33
+"MAR","Soya beans",1000,143
+"MAR","Sugar cane",6753,25
+"MAR","Vetches",3532,100
+"MAR","Pulses, Total",293044,24
+"MOZ","Beans, dry",1163750,154
+"MOZ","Cow peas, dry",348010,22
+"MOZ","Groundnuts, excluding shelled",575792,79
+"MOZ","Rice",365796,33
+"MOZ","Soya beans",80000,143
+"MOZ","Sugar cane",30661,25
+"MOZ","Pulses, Total",1843487,24
+"NAM","Beans, dry",81,154
+"NAM","Groundnuts, excluding shelled",1074,79
+"NAM","Pulses, Total",20984,24
+"NER","Bambara beans, dry",107531,27
+"NER","Beans, dry",36196,154
+"NER","Broad beans and horse beans, green",1973,20
+"NER","Chick peas, dry",418,34
+"NER","Cow peas, dry",6006268,22
+"NER","Groundnuts, excluding shelled",1020000,79
+"NER","Other beans, green",9134,20
+"NER","Peas, dry",2639,63
+"NER","Peas, green",8,63
+"NER","Rice",30000,33
+"NER","Sugar cane",11816,25
+"NER","Pulses, Total",6193251,24
+"NGA","Cow peas, dry",4984907,22
+"NGA","Groundnuts, excluding shelled",3450000,79
+"NGA","Rice",4509800,33
+"NGA","Soya beans",1200000,143
+"NGA","Sugar cane",86707,25
+"NGA","Pulses, Total",5135247,24
+"STP","Other beans, green",56,20
+"SEN","Cow peas, dry",244576,22
+"SEN","Groundnuts, excluding shelled",1188774,79
+"SEN","Other beans, green",1473,20
+"SEN","Rice",398367,33
+"SEN","Sugar cane",11271,25
+"SEN","Pulses, Total",244645,24
+"ZAF","Beans, dry",36650,154
+"ZAF","Cow peas, dry",10570,22
+"ZAF","Groundnuts, excluding shelled",31300,79
+"ZAF","Lupins",16000,61
+"ZAF","Other beans, green",2983,20
+"ZAF","Peas, dry",899,63
+"ZAF","Peas, green",2643,63
+"ZAF","Rice",1065,33
+"ZAF","Soya beans",1148300,143
+"ZAF","Sugar cane",265225,25
+"ZAF","Pulses, Total",64119,24
+"TGO","Bambara beans, dry",29786,27
+"TGO","Beans, dry",397626,154
+"TGO","Chick peas, dry",2057,34
+"TGO","Groundnuts, excluding shelled",59903,79
+"TGO","Rice",113825,33
+"TGO","Soya beans",273257,143
+"TGO","Pulses, Total",429469,24
+"TUN","Beans, dry",303,154
+"TUN","Broad beans and horse beans, dry",52329,20
+"TUN","Broad beans and horse beans, green",5982,20
+"TUN","Chick peas, dry",7413,34
+"TUN","Lentils, dry",3449,54
+"TUN","Locust beans (carobs)",410,20
+"TUN","Other beans, green",301,20
+"TUN","Peas, dry",5936,63
+"TUN","Peas, green",12681,63
+"TUN","Vetches",107,100
+"TUN","Pulses, Total",102139,24
+"UGA","Beans, dry",1164419,154
+"UGA","Chick peas, dry",9119,34
+"UGA","Cow peas, dry",26218,22
+"UGA","Groundnuts, excluding shelled",330000,79
+"UGA","Peas, dry",25087,63
+"UGA","Pigeon peas, dry",40129,22
+"UGA","Rice",2e+05,33
+"UGA","Soya beans",210000,143
+"UGA","Sugar cane",88328,25
+"UGA","Pulses, Total",1264972,24
+"TZA","Beans, dry",1080752,154
+"TZA","Broad beans and horse beans, green",1663,20
+"TZA","Chick peas, dry",18265,34
+"TZA","Cow peas, dry",201009,22
+"TZA","Groundnuts, excluding shelled",669260,79
+"TZA","Other beans, green",1076,20
+"TZA","Peas, dry",48608,63
+"TZA","Peas, green",5401,63
+"TZA","Pigeon peas, dry",241782,22
+"TZA","Rice",1200000,33
+"TZA","Soya beans",33247,143
+"TZA","Sugar cane",48778,25
+"TZA","Pulses, Total",1635904,24
+"ZMB","Bambara beans, dry",6640,27
+"ZMB","Beans, dry",131840,154
+"ZMB","Cow peas, dry",10004,22
+"ZMB","Groundnuts, excluding shelled",325576,79
+"ZMB","Rice",49414,33
+"ZMB","Soya beans",603903,143
+"ZMB","Sugar cane",44854,25
+"ZMB","Pulses, Total",214199,24
+"ZWE","Bambara beans, dry",131421,27
+"ZWE","Beans, dry",61718,154
+"ZWE","Broad beans and horse beans, green",164,20
+"ZWE","Chick peas, dry",253,34
+"ZWE","Cow peas, dry",83410,22
+"ZWE","Groundnuts, excluding shelled",369772,79
+"ZWE","Other beans, green",1003,20
+"ZWE","Peas, green",453,63
+"ZWE","Rice",224,33
+"ZWE","Soya beans",37658,143
+"ZWE","Sugar cane",79722,25
+"ZWE","Pulses, Total",282494,24
